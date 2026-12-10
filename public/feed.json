@@ -29,8 +29,95 @@
   "refresh_interval_minutes": 15,
   "page_refresh_seconds": 60,
   "generator": "Canton Signal Feed briefing pipeline (Infiniti Signals)",
-  "updated": "2026-12-10T05:21:00-05:00",
+  "updated": "2026-12-10T05:36:00-05:00",
   "items": [
+    {
+      "id": "canton-2026-12-10_0536-est",
+      "slug": "tritemius-swap-contest-draws-27-canton-projects-3-500-swaps",
+      "url": "https://canton.w3ai.io/feed/tritemius-swap-contest-draws-27-canton-projects-3-500-swaps",
+      "title": "Tritemius swap contest draws 27 Canton projects, 3,500 swaps",
+      "content_text": "Canton Signal Feed (Dec 10, 2026 · 5:36 AM ET)\n\n- **Tritemius swap contest draws 27 Canton projects, 3,500 swaps** — Tritemius counted more than 3,500 completed swaps and over 750,000 CC in volume during its swap competition, with 27 Canton ecosystem projects taking part (CantonNews)\n- **Canton 3.8.0 ships protocol 38, makes BFT sequencer sole option** — Canton 3.8.0, released December 2, focuses on hardening, resilience and Ledger API features; protocol version 38 is now stable with new collection size limits, the BFT sequencer is the only supported sequencer with CometBFT drivers removed, and Ledger API access tokens can now be scoped to API areas (Canton Network Docs)\n- **Canton Strategic posts first positive EBITDA as revenue doubles** — Canton Strategic Holdings (Nasdaq: CNTN) reported third-quarter revenue of $3.05 million, up 104% from the second quarter, and its first positive adjusted EBITDA at $610,414; Super Validator revenue rose 686% to $1.50 million, while the headline net loss widened to $35.08 million on an unrealised loss on its digital asset holdings (CantonCap)\n- **Free traffic was 100GB of 720GB in draft's December 8 update** — A December 8 update to the draft by Simon Meier and Bernhard Elsner, which proposes cutting the free validator traffic allowance to roughly $10 a month from an upper limit of $864 a day, put free traffic at about 100 GB of roughly 720 GB used across the network in the prior 30 days, about 14%; The Hub's founder counter-proposed on December 7 with per-app allowances tied to user traffic, and the draft still awaits a decision (CantonNews)\n- **Featured app rights on Canton reach 152 in December 9 record** — CCTools' final December 9 record counts 152 featured app rights on Canton, up from 151 in the December 5 record, with 122 of the rights named in an accepted transaction that day and 105 directory projects holding a featured app right (CCTools)\n\nNetwork: Canton Coin (CC) trades at $0.0691, with a market cap of $2.78 billion and 24-hour trading volume of $9.45 million, in a 24-hour range of $0.0685 to $0.0732, with circulating supply of 40.19 billion CC (NowPrice).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana\nCanton Network Docs: https://docs.canton.network/global-synchronizer/release-notes/canton-releases/3-8-0\nCantonCap: https://www.cantoncap.cc/news/canton-strategic-holdings-posts-first-positive-adjusted-ebitda-as-q3-revenue-ris-903ffd\nCantonNews: https://cantonnews.org/canton-developers-propose-cutting-free-validator-traffic-to-about-10-a-month\nCCTools: https://cctools.network/network\nNowPrice: https://nowprice.io/crypto/canton-network",
+      "content_html": "<p>Canton Signal Feed (Dec 10, 2026 · 5:36 AM ET)<br/><br/>- **Tritemius swap contest draws 27 Canton projects, 3,500 swaps** — Tritemius counted more than 3,500 completed swaps and over 750,000 CC in volume during its swap competition, with 27 Canton ecosystem projects taking part (CantonNews)<br/>- **Canton 3.8.0 ships protocol 38, makes BFT sequencer sole option** — Canton 3.8.0, released December 2, focuses on hardening, resilience and Ledger API features; protocol version 38 is now stable with new collection size limits, the BFT sequencer is the only supported sequencer with CometBFT drivers removed, and Ledger API access tokens can now be scoped to API areas (Canton Network Docs)<br/>- **Canton Strategic posts first positive EBITDA as revenue doubles** — Canton Strategic Holdings (Nasdaq: CNTN) reported third-quarter revenue of $3.05 million, up 104% from the second quarter, and its first positive adjusted EBITDA at $610,414; Super Validator revenue rose 686% to $1.50 million, while the headline net loss widened to $35.08 million on an unrealised loss on its digital asset holdings (CantonCap)<br/>- **Free traffic was 100GB of 720GB in draft&#x27;s December 8 update** — A December 8 update to the draft by Simon Meier and Bernhard Elsner, which proposes cutting the free validator traffic allowance to roughly $10 a month from an upper limit of $864 a day, put free traffic at about 100 GB of roughly 720 GB used across the network in the prior 30 days, about 14%; The Hub&#x27;s founder counter-proposed on December 7 with per-app allowances tied to user traffic, and the draft still awaits a decision (CantonNews)<br/>- **Featured app rights on Canton reach 152 in December 9 record** — CCTools&#x27; final December 9 record counts 152 featured app rights on Canton, up from 151 in the December 5 record, with 122 of the rights named in an accepted transaction that day and 105 directory projects holding a featured app right (CCTools)<br/><br/>Network: Canton Coin (CC) trades at $0.0691, with a market cap of $2.78 billion and 24-hour trading volume of $9.45 million, in a 24-hour range of $0.0685 to $0.0732, with circulating supply of 40.19 billion CC (NowPrice).<br/><br/>Original sources:<br/>CantonNews: https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana<br/>Canton Network Docs: https://docs.canton.network/global-synchronizer/release-notes/canton-releases/3-8-0<br/>CantonCap: https://www.cantoncap.cc/news/canton-strategic-holdings-posts-first-positive-adjusted-ebitda-as-q3-revenue-ris-903ffd<br/>CantonNews: https://cantonnews.org/canton-developers-propose-cutting-free-validator-traffic-to-about-10-a-month<br/>CCTools: https://cctools.network/network<br/>NowPrice: https://nowprice.io/crypto/canton-network</p>",
+      "date_published": "2026-12-10T05:36:00-05:00",
+      "date_modified": "2026-12-10T05:36:00-05:00",
+      "authors": [
+        {
+          "name": "Infiniti Signals",
+          "url": "https://infiniti.w3ai.io"
+        }
+      ],
+      "tags": [
+        "Canton Network",
+        "Canton Coin",
+        "tokenization",
+        "RWA",
+        "Digital Asset",
+        "institutional blockchain"
+      ],
+      "image": null,
+      "external_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "source_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "original_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana"
+        },
+        {
+          "source": "Canton Network Docs",
+          "url": "https://docs.canton.network/global-synchronizer/release-notes/canton-releases/3-8-0"
+        },
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/canton-strategic-holdings-posts-first-positive-adjusted-ebitda-as-q3-revenue-ris-903ffd"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-developers-propose-cutting-free-validator-traffic-to-about-10-a-month"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/network"
+        },
+        {
+          "source": "NowPrice",
+          "url": "https://nowprice.io/crypto/canton-network"
+        }
+      ],
+      "timestamp": "Dec 10, 2026 · 5:36 AM ET",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 5:36 AM ET)\n\n- **Tritemius swap contest draws 27 Canton projects, 3,500 swaps** — Tritemius counted more than 3,500 completed swaps and over 750,000 CC in volume during its swap competition, with 27 Canton ecosystem projects taking part (CantonNews)\n- **Canton 3.8.0 ships protocol 38, makes BFT sequencer sole option** — Canton 3.8.0, released December 2, focuses on hardening, resilience and Ledger API features; protocol version 38 is now stable with new collection size limits, the BFT sequencer is the only supported sequencer with CometBFT drivers removed, and Ledger API access tokens can now be scoped to API areas (Canton Network Docs)\n- **Canton Strategic posts first positive EBITDA as revenue doubles** — Canton Strategic Holdings (Nasdaq: CNTN) reported third-quarter revenue of $3.05 million, up 104% from the second quarter, and its first positive adjusted EBITDA at $610,414; Super Validator revenue rose 686% to $1.50 million, while the headline net loss widened to $35.08 million on an unrealised loss on its digital asset holdings (CantonCap)\n- **Free traffic was 100GB of 720GB in draft's December 8 update** — A December 8 update to the draft by Simon Meier and Bernhard Elsner, which proposes cutting the free validator traffic allowance to roughly $10 a month from an upper limit of $864 a day, put free traffic at about 100 GB of roughly 720 GB used across the network in the prior 30 days, about 14%; The Hub's founder counter-proposed on December 7 with per-app allowances tied to user traffic, and the draft still awaits a decision (CantonNews)\n- **Featured app rights on Canton reach 152 in December 9 record** — CCTools' final December 9 record counts 152 featured app rights on Canton, up from 151 in the December 5 record, with 122 of the rights named in an accepted transaction that day and 105 directory projects holding a featured app right (CCTools)\n\nNetwork: Canton Coin (CC) trades at $0.0691, with a market cap of $2.78 billion and 24-hour trading volume of $9.45 million, in a 24-hour range of $0.0685 to $0.0732, with circulating supply of 40.19 billion CC (NowPrice).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana\nCanton Network Docs: https://docs.canton.network/global-synchronizer/release-notes/canton-releases/3-8-0\nCantonCap: https://www.cantoncap.cc/news/canton-strategic-holdings-posts-first-positive-adjusted-ebitda-as-q3-revenue-ris-903ffd\nCantonNews: https://cantonnews.org/canton-developers-propose-cutting-free-validator-traffic-to-about-10-a-month\nCCTools: https://cctools.network/network\nNowPrice: https://nowprice.io/crypto/canton-network",
+      "image_url": null,
+      "published": "2026-12-10T05:36:00-05:00",
+      "kind": "briefing",
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana"
+        },
+        {
+          "source": "Canton Network Docs",
+          "url": "https://docs.canton.network/global-synchronizer/release-notes/canton-releases/3-8-0"
+        },
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/canton-strategic-holdings-posts-first-positive-adjusted-ebitda-as-q3-revenue-ris-903ffd"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-developers-propose-cutting-free-validator-traffic-to-about-10-a-month"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/network"
+        },
+        {
+          "source": "NowPrice",
+          "url": "https://nowprice.io/crypto/canton-network"
+        }
+      ]
+    },
     {
       "id": "canton-2026-12-10_0521-est",
       "slug": "circle-native-usdc-clears-path-to-canton-mainnet-vote",
@@ -8191,43 +8278,6 @@
       "body": "Canton Signal Feed (Nov 18, 2026 · 9:12 PM ET)\n\n- **DTCC's Canton tokenization pilot runs under an SEC no-action letter that keeps tokenized entitlements outside DTC's collateral calculations** — The staff relief, dated December 11, 2025, lets DTC participants record security entitlements on distributed ledger technology as Tokenized Entitlements covering Russell 1000 stocks, major-index ETFs and Treasuries, with the tokens keeping the same ownership rights and investor protections as the underlying securities but carrying no collateral or settlement value for DTC's Net Debit Cap or Collateral Monitor; the relief is withdrawn three years from the date DTC launched the service, 24X Exchange has filed rules referencing the pilot, and the service itself went live on October 28, 2026 on Canton and DTCC's private Besu network with 34 eligible securities representing about $30 trillion and 20 participants signed at launch (EDS Tokenized Securities Rails)\n- **Goldman Sachs, Hong Kong FMI Services and Moody's Ratings sit on the Global Synchronizer Foundation, taking its membership past 30 participants** — The three joined the Foundation that governs the Global Synchronizer alongside participants including Broadridge, Tradeweb and Digital Asset, with the Linux Foundation supporting the Foundation under an open governance model; Goldman Sachs digital assets head Mathew McDermott tied the seat to the bank's work on blockchain innovation in regulated markets, Moody's Ratings digital economy head Fabian Astic tied it to helping market participants assess digital finance risks and opportunities, and Foundation chair Jorgen Ouaknine of Euroclear chairs the body (Mondo Visione)\n- **Canton Foundation's Daml 3 developer certification is live, with free self-paced courses and a $150 exam** — The programme, launched November 10, certifies practical mastery of Daml 3 and Canton 3.x, testing whether developers can apply Canton's authorisation and privacy principles — controlling who may act on a contract and who may see its terms — in production applications for regulated markets; existing Daml 2 developers can migrate their skills and codebases to the current stack, and Foundation chief operating officer Amanda Martin said the standard is meant to give financial institutions confidence that the applications they rely on are built by developers who understand regulated-market requirements (MarsBit)\n- **Ledger data shows the biggest Canton names barely bought network traffic in the month around the DTCC go-live, a CCTools analysis finds** — Reading Canton Scan traffic purchases from October 6 to November 7, the analysis finds a DTCC node bought traffic once, on October 26, paying 787,155 Canton Coin (about $79,000, roughly 5% of that day's burn), while HSBC, Franklin Templeton, Tradeweb, Goldman Sachs and Broadridge nodes bought no traffic at all in the window; network-wide burning held at about 15 million Canton Coin a day after the go-live, four nodes — Temple, Kora, Cantor8 and Obsidian — account for 87.5% of all traffic burn, and minting of about 21.9 million Canton Coin a day against about 15.2 million burned left net new supply of about 6.7 million a day, a gap the analysis says regular institutional traffic purchases or a daily burn that catches up with minting would need to close (CCTools)\n\nNetwork: CC $0.08196 | Market cap $3.28B (rank 22) | 24h volume $7.89M spot and $17.85M futures | Circulating supply about 40.08B CC, down 0.24% in 24 hours with a 24-hour range of $0.08101 to $0.08556 at the latest read; milestone: applications supported by Canton currently process more than $6 trillion in on-chain assets (CoinGlass for market data; Canton Foundation for the milestone)",
       "image_url": null,
       "published": "2026-11-18T21:12:00-05:00",
-      "kind": "briefing",
-      "source_links": []
-    },
-    {
-      "id": "canton-2026-11-18_2042-est",
-      "slug": "dfns-adds-canton-token-standard-v2-allocations-support-letting-institutions-lock-the-canto",
-      "url": "https://canton.w3ai.io/feed/dfns-adds-canton-token-standard-v2-allocations-support-letting-institutions-lock-the-canto",
-      "title": "DFNS adds Canton Token Standard V2 allocations support, letting institutions lock the Canton leg of a trade until settlement",
-      "content_text": "Canton Signal Feed (Nov 18, 2026 · 8:42 PM ET)\n\n- **DFNS adds Canton Token Standard V2 allocations support, letting institutions lock the Canton leg of a trade until settlement** — DFNS announced allocations support for CIP-112, the V2 evolution of the Canton Network Token Standard, adding committed allocations that lock the Canton leg of a trade until an agreed settlement deadline so the other leg can be coordinated with certainty, alongside pre-approvals so incoming deliveries settle without manual acceptance and delivery-versus-payment allocations that settle securities and cash together; DFNS is also an official signing provider for CIP-103 compliant applications through the Canton Wallet Gateway and operates validators on MainNet, TestNet and DevNet (DFNS)\n- **Uber's Canton treasury pilot shows a non-financial company settling tokenized cash against a tokenized fund, including over a weekend** — In the October 30 pilot led by HSBC with Franklin Templeton, Tradeweb and Fireblocks, Uber used HSBC Tokenized Deposits to buy Franklin Templeton tokenized money market fund shares on Tradeweb through delivery-versus-payment transactions on Canton via Fireblocks, then liquidated part of the holding over a weekend while continuing to earn yield throughout the investment lifecycle, capturing about a day and a half of yield that traditional market hours would have left unavailable (Canton Network)\n- **New Canton research finds network voting concentrated in 13 Super Validator node operators despite about 60 Super Validators** — The analysis, shared for consideration under the Canton Foundation's Community Research Grants programme with data as of September 30, 2026, finds that only the 13 Super Validator node operators vote on network changes, by two-thirds majority, with Digital Asset operating two of the 13 nodes, and puts the Canton Foundation's published Super Validator weight at 404.45 units in total (Medium)\n\nNetwork: CC $0.082583 | Market cap $3.31B | 24h volume $13.13M | Circulating supply 40,072,723,000 CC, up 2.53% in 24 hours at the latest read; milestone: more than 150 applications are live or emerging on Canton and Digital Asset works with more than 700 ecosystem participants (3Commas, reporting CoinGecko figures, for market data; DFNS for the milestone)",
-      "content_html": "<p>Canton Signal Feed (Nov 18, 2026 · 8:42 PM ET)<br/><br/>- **DFNS adds Canton Token Standard V2 allocations support, letting institutions lock the Canton leg of a trade until settlement** — DFNS announced allocations support for CIP-112, the V2 evolution of the Canton Network Token Standard, adding committed allocations that lock the Canton leg of a trade until an agreed settlement deadline so the other leg can be coordinated with certainty, alongside pre-approvals so incoming deliveries settle without manual acceptance and delivery-versus-payment allocations that settle securities and cash together; DFNS is also an official signing provider for CIP-103 compliant applications through the Canton Wallet Gateway and operates validators on MainNet, TestNet and DevNet (DFNS)<br/>- **Uber&#x27;s Canton treasury pilot shows a non-financial company settling tokenized cash against a tokenized fund, including over a weekend** — In the October 30 pilot led by HSBC with Franklin Templeton, Tradeweb and Fireblocks, Uber used HSBC Tokenized Deposits to buy Franklin Templeton tokenized money market fund shares on Tradeweb through delivery-versus-payment transactions on Canton via Fireblocks, then liquidated part of the holding over a weekend while continuing to earn yield throughout the investment lifecycle, capturing about a day and a half of yield that traditional market hours would have left unavailable (Canton Network)<br/>- **New Canton research finds network voting concentrated in 13 Super Validator node operators despite about 60 Super Validators** — The analysis, shared for consideration under the Canton Foundation&#x27;s Community Research Grants programme with data as of September 30, 2026, finds that only the 13 Super Validator node operators vote on network changes, by two-thirds majority, with Digital Asset operating two of the 13 nodes, and puts the Canton Foundation&#x27;s published Super Validator weight at 404.45 units in total (Medium)<br/><br/>Network: CC $0.082583 | Market cap $3.31B | 24h volume $13.13M | Circulating supply 40,072,723,000 CC, up 2.53% in 24 hours at the latest read; milestone: more than 150 applications are live or emerging on Canton and Digital Asset works with more than 700 ecosystem participants (3Commas, reporting CoinGecko figures, for market data; DFNS for the milestone)</p>",
-      "date_published": "2026-11-18T20:42:00-05:00",
-      "date_modified": "2026-11-18T20:42:00-05:00",
-      "authors": [
-        {
-          "name": "Infiniti Signals",
-          "url": "https://infiniti.w3ai.io"
-        }
-      ],
-      "tags": [
-        "Canton Network",
-        "Canton Coin",
-        "tokenization",
-        "RWA",
-        "Digital Asset",
-        "institutional blockchain"
-      ],
-      "image": null,
-      "external_url": null,
-      "source_url": null,
-      "original_url": null,
-      "source": null,
-      "publisher": null,
-      "links": [],
-      "timestamp": "Nov 18, 2026 · 8:42 PM ET",
-      "body": "Canton Signal Feed (Nov 18, 2026 · 8:42 PM ET)\n\n- **DFNS adds Canton Token Standard V2 allocations support, letting institutions lock the Canton leg of a trade until settlement** — DFNS announced allocations support for CIP-112, the V2 evolution of the Canton Network Token Standard, adding committed allocations that lock the Canton leg of a trade until an agreed settlement deadline so the other leg can be coordinated with certainty, alongside pre-approvals so incoming deliveries settle without manual acceptance and delivery-versus-payment allocations that settle securities and cash together; DFNS is also an official signing provider for CIP-103 compliant applications through the Canton Wallet Gateway and operates validators on MainNet, TestNet and DevNet (DFNS)\n- **Uber's Canton treasury pilot shows a non-financial company settling tokenized cash against a tokenized fund, including over a weekend** — In the October 30 pilot led by HSBC with Franklin Templeton, Tradeweb and Fireblocks, Uber used HSBC Tokenized Deposits to buy Franklin Templeton tokenized money market fund shares on Tradeweb through delivery-versus-payment transactions on Canton via Fireblocks, then liquidated part of the holding over a weekend while continuing to earn yield throughout the investment lifecycle, capturing about a day and a half of yield that traditional market hours would have left unavailable (Canton Network)\n- **New Canton research finds network voting concentrated in 13 Super Validator node operators despite about 60 Super Validators** — The analysis, shared for consideration under the Canton Foundation's Community Research Grants programme with data as of September 30, 2026, finds that only the 13 Super Validator node operators vote on network changes, by two-thirds majority, with Digital Asset operating two of the 13 nodes, and puts the Canton Foundation's published Super Validator weight at 404.45 units in total (Medium)\n\nNetwork: CC $0.082583 | Market cap $3.31B | 24h volume $13.13M | Circulating supply 40,072,723,000 CC, up 2.53% in 24 hours at the latest read; milestone: more than 150 applications are live or emerging on Canton and Digital Asset works with more than 700 ecosystem participants (3Commas, reporting CoinGecko figures, for market data; DFNS for the milestone)",
-      "image_url": null,
-      "published": "2026-11-18T20:42:00-05:00",
       "kind": "briefing",
       "source_links": []
     }
