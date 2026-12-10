@@ -29,8 +29,95 @@
   "refresh_interval_minutes": 15,
   "page_refresh_seconds": 60,
   "generator": "Canton Signal Feed briefing pipeline (Infiniti Signals)",
-  "updated": "2026-12-10T05:51:00-05:00",
+  "updated": "2026-12-10T06:51:00-05:00",
   "items": [
+    {
+      "id": "canton-2026-12-10_0651-est",
+      "slug": "digital-asset-outer-sunset-seek-15m-cc-for-universal-burn",
+      "url": "https://canton.w3ai.io/feed/digital-asset-outer-sunset-seek-15m-cc-for-universal-burn",
+      "title": "Digital Asset, Outer Sunset seek 15M CC for Universal Burn",
+      "content_text": "Canton Signal Feed (Dec 10, 2026 · 6:51 AM ET)\n\n- **Digital Asset, Outer Sunset seek 15M CC for Universal Burn** — Digital Asset and Outer Sunset, a Five North subsidiary, are asking the Canton Development Fund for 15 million CC to build the Universal Burn software for dedicated synchronizers; their proposal entered a 21-day Development Fund vote on December 2, with five million CC budgeted for delivery milestones and the remaining ten million dependent on adoption, including production use by an outside operator and paymaster burn targets of $50 million and $500 million in value (CantonNews)\n- **India's CCIL selects Canton for onchain settlement** — The Clearing Corporation of India Limited (CCIL), India's central counterparty for government bonds, money markets and foreign exchange, announced a strategic collaboration with Digital Asset on December 10 to integrate the Canton Network alongside its existing infrastructure for fixed income, derivatives, foreign exchange and money markets, keeping the privacy and regulatory controls those markets require; the partners gave no launch date or first use case (Digital Asset)\n- **ChainSafe adds USDCx payments to its Canton x402 facilitator** — Merchants using ChainSafe's x402 facilitator on Canton mainnet can now charge in USDCx as well as Canton Coin; the facilitator checks and settles a payment when a customer requests paid content or data, giving services a dollar-denominated way to collect, and merchants must first enable transfer preapproval for USDCx in their dashboard or payments will be declined (CantonNews)\n- **Certora analyzer maps 3,017 cross-package Daml interactions** — Certora's open-source Daml Package Analyzer, built with a Canton Foundation grant and published on December 8, reads compiled Daml packages and reports every cross-package interaction their choices perform; run over the full Splice corpus behind the Global Synchronizer, it mapped 3,017 cross-package interactions across 165 DAR files in about 33 seconds, and its reports compare package versions so reviewers can see what an upgrade changed (Canton Foundation)\n- **Canton Foundation seeks auditors for five network areas** — The Canton Foundation is inviting experienced security audit firms to submit quotes for five areas of the network — ISS / BFT Orderer, Logical Synchronizer Migration, Crypto API, Sequencer Public API, and Ledger and JSON API — as part of a broader ongoing security review programme covering 11 critical areas; submissions are evaluated by the Foundation's Technology & Operations Security Subcommittee together with core contributors including Digital Asset, with quotes due 14 calendar days from the November 24 announcement (Canton Foundation)\n\nNetwork: Canton Coin (CC) trades at $0.069435, with a market cap of $2.79 billion and 24-hour trading volume of $9.27 million, up 0.65% in 24 hours, with circulating supply of 40.19 billion CC (MarketOrbs); the network counts 1,611 validators alongside 13 Super Validators (CantonNews).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn\nDigital Asset: https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement\nCantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments\nCanton Foundation: https://canton.foundation/daml-package-analyzer-canton/\nCanton Foundation: https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/\nMarketOrbs: https://marketorbs.com/coins/canton-network",
+      "content_html": "<p>Canton Signal Feed (Dec 10, 2026 · 6:51 AM ET)<br/><br/>- **Digital Asset, Outer Sunset seek 15M CC for Universal Burn** — Digital Asset and Outer Sunset, a Five North subsidiary, are asking the Canton Development Fund for 15 million CC to build the Universal Burn software for dedicated synchronizers; their proposal entered a 21-day Development Fund vote on December 2, with five million CC budgeted for delivery milestones and the remaining ten million dependent on adoption, including production use by an outside operator and paymaster burn targets of $50 million and $500 million in value (CantonNews)<br/>- **India&#x27;s CCIL selects Canton for onchain settlement** — The Clearing Corporation of India Limited (CCIL), India&#x27;s central counterparty for government bonds, money markets and foreign exchange, announced a strategic collaboration with Digital Asset on December 10 to integrate the Canton Network alongside its existing infrastructure for fixed income, derivatives, foreign exchange and money markets, keeping the privacy and regulatory controls those markets require; the partners gave no launch date or first use case (Digital Asset)<br/>- **ChainSafe adds USDCx payments to its Canton x402 facilitator** — Merchants using ChainSafe&#x27;s x402 facilitator on Canton mainnet can now charge in USDCx as well as Canton Coin; the facilitator checks and settles a payment when a customer requests paid content or data, giving services a dollar-denominated way to collect, and merchants must first enable transfer preapproval for USDCx in their dashboard or payments will be declined (CantonNews)<br/>- **Certora analyzer maps 3,017 cross-package Daml interactions** — Certora&#x27;s open-source Daml Package Analyzer, built with a Canton Foundation grant and published on December 8, reads compiled Daml packages and reports every cross-package interaction their choices perform; run over the full Splice corpus behind the Global Synchronizer, it mapped 3,017 cross-package interactions across 165 DAR files in about 33 seconds, and its reports compare package versions so reviewers can see what an upgrade changed (Canton Foundation)<br/>- **Canton Foundation seeks auditors for five network areas** — The Canton Foundation is inviting experienced security audit firms to submit quotes for five areas of the network — ISS / BFT Orderer, Logical Synchronizer Migration, Crypto API, Sequencer Public API, and Ledger and JSON API — as part of a broader ongoing security review programme covering 11 critical areas; submissions are evaluated by the Foundation&#x27;s Technology &amp; Operations Security Subcommittee together with core contributors including Digital Asset, with quotes due 14 calendar days from the November 24 announcement (Canton Foundation)<br/><br/>Network: Canton Coin (CC) trades at $0.069435, with a market cap of $2.79 billion and 24-hour trading volume of $9.27 million, up 0.65% in 24 hours, with circulating supply of 40.19 billion CC (MarketOrbs); the network counts 1,611 validators alongside 13 Super Validators (CantonNews).<br/><br/>Original sources:<br/>CantonNews: https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn<br/>Digital Asset: https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement<br/>CantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments<br/>Canton Foundation: https://canton.foundation/daml-package-analyzer-canton/<br/>Canton Foundation: https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/<br/>MarketOrbs: https://marketorbs.com/coins/canton-network</p>",
+      "date_published": "2026-12-10T06:51:00-05:00",
+      "date_modified": "2026-12-10T06:51:00-05:00",
+      "authors": [
+        {
+          "name": "Infiniti Signals",
+          "url": "https://infiniti.w3ai.io"
+        }
+      ],
+      "tags": [
+        "Canton Network",
+        "Canton Coin",
+        "tokenization",
+        "RWA",
+        "Digital Asset",
+        "institutional blockchain"
+      ],
+      "image": null,
+      "external_url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn",
+      "source_url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn",
+      "original_url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn"
+        },
+        {
+          "source": "Digital Asset",
+          "url": "https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/daml-package-analyzer-canton/"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/"
+        },
+        {
+          "source": "MarketOrbs",
+          "url": "https://marketorbs.com/coins/canton-network"
+        }
+      ],
+      "timestamp": "Dec 10, 2026 · 6:51 AM ET",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 6:51 AM ET)\n\n- **Digital Asset, Outer Sunset seek 15M CC for Universal Burn** — Digital Asset and Outer Sunset, a Five North subsidiary, are asking the Canton Development Fund for 15 million CC to build the Universal Burn software for dedicated synchronizers; their proposal entered a 21-day Development Fund vote on December 2, with five million CC budgeted for delivery milestones and the remaining ten million dependent on adoption, including production use by an outside operator and paymaster burn targets of $50 million and $500 million in value (CantonNews)\n- **India's CCIL selects Canton for onchain settlement** — The Clearing Corporation of India Limited (CCIL), India's central counterparty for government bonds, money markets and foreign exchange, announced a strategic collaboration with Digital Asset on December 10 to integrate the Canton Network alongside its existing infrastructure for fixed income, derivatives, foreign exchange and money markets, keeping the privacy and regulatory controls those markets require; the partners gave no launch date or first use case (Digital Asset)\n- **ChainSafe adds USDCx payments to its Canton x402 facilitator** — Merchants using ChainSafe's x402 facilitator on Canton mainnet can now charge in USDCx as well as Canton Coin; the facilitator checks and settles a payment when a customer requests paid content or data, giving services a dollar-denominated way to collect, and merchants must first enable transfer preapproval for USDCx in their dashboard or payments will be declined (CantonNews)\n- **Certora analyzer maps 3,017 cross-package Daml interactions** — Certora's open-source Daml Package Analyzer, built with a Canton Foundation grant and published on December 8, reads compiled Daml packages and reports every cross-package interaction their choices perform; run over the full Splice corpus behind the Global Synchronizer, it mapped 3,017 cross-package interactions across 165 DAR files in about 33 seconds, and its reports compare package versions so reviewers can see what an upgrade changed (Canton Foundation)\n- **Canton Foundation seeks auditors for five network areas** — The Canton Foundation is inviting experienced security audit firms to submit quotes for five areas of the network — ISS / BFT Orderer, Logical Synchronizer Migration, Crypto API, Sequencer Public API, and Ledger and JSON API — as part of a broader ongoing security review programme covering 11 critical areas; submissions are evaluated by the Foundation's Technology & Operations Security Subcommittee together with core contributors including Digital Asset, with quotes due 14 calendar days from the November 24 announcement (Canton Foundation)\n\nNetwork: Canton Coin (CC) trades at $0.069435, with a market cap of $2.79 billion and 24-hour trading volume of $9.27 million, up 0.65% in 24 hours, with circulating supply of 40.19 billion CC (MarketOrbs); the network counts 1,611 validators alongside 13 Super Validators (CantonNews).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn\nDigital Asset: https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement\nCantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments\nCanton Foundation: https://canton.foundation/daml-package-analyzer-canton/\nCanton Foundation: https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/\nMarketOrbs: https://marketorbs.com/coins/canton-network",
+      "image_url": null,
+      "published": "2026-12-10T06:51:00-05:00",
+      "kind": "briefing",
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn"
+        },
+        {
+          "source": "Digital Asset",
+          "url": "https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/daml-package-analyzer-canton/"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/"
+        },
+        {
+          "source": "MarketOrbs",
+          "url": "https://marketorbs.com/coins/canton-network"
+        }
+      ]
+    },
     {
       "id": "canton-2026-12-10_0551-est",
       "slug": "fairmint-moves-800m-in-equity-records-from-base-to-canton",
@@ -8283,43 +8370,6 @@
       "body": "Canton Signal Feed (Nov 18, 2026 · 11:12 PM ET)\n\n- **Marex is approved as a Canton Super Validator with a maximum weight of 10, running through the MPC-Holding-Inc node** — The global financial services platform, active in execution, clearing, financing and prime services, adds commodities and clearing market expertise to the group of operators running Canton's Global Synchronizer, and the on-chain vote to grant that weight has been opened (CC Space)\n- **Canton ecosystem funding totals $415 million across three recorded rounds, led by the $355 million raise in June 2026** — That round drew a16z crypto, Citadel Securities, Apollo Funds, BNP Paribas, Broadridge, CME Ventures, Coinbase Ventures, HSBC, S&P Global, SBI Group and Tradeweb Markets, alongside a $50 million strategic round in December 2025 backed by BNY Mellon, Nasdaq Ventures, iCapital and S&P Global and a $10 million round in July 2026 from Shinhan Venture Capital and SC Ventures (DefiLlama)\n- **Canton's third-quarter developer recap shows Dev Fund-backed builder tools now shipping, including a DAR cross-package analyzer and a Hardhat-style deployment tool** — The Canton Foundation's Q3 DevRel recap highlights daml-analyzer, built by Certora to analyse Daml application packages, and canton-deploy, built by LYNC as a deployment tool in the style of Ethereum's Hardhat, as part of the tooling the Development Fund has backed into production for teams building on Canton (CC Space)\n- **Canton network traffic is priced at $60 per megabyte, and validators recover at most 20 cents of Canton Coin for every dollar of traffic they burn** — Synchronizer traffic fees are quoted in dollars but settled in Canton Coin, and the minting cap means validator rewards offset only a fraction of infrastructure spend rather than refunding it, so traffic belongs in the cost column for institutions modelling Canton operations, with rewards booked as partial recovery (Catalyx)\n\nNetwork: CC $0.08276 | Market cap $3.32B (rank 25) | 24h volume $12.58M | Circulating supply 40.08B CC, with a 24-hour range of $0.081141 to $0.085597 and market cap down 1.69% in 24 hours at the latest read; milestone: Canton DeFi total value locked stands at $11.33M across 8 tracked protocols with $16.45M in 24-hour DEX volume, Temple the largest protocol at $5.98M (Bybit, reporting CoinGecko data, for market data; DefiLlama for the milestone)",
       "image_url": null,
       "published": "2026-11-18T23:12:00-05:00",
-      "kind": "briefing",
-      "source_links": []
-    },
-    {
-      "id": "canton-2026-11-18_2142-est",
-      "slug": "zenith-joins-dtcc-s-tokenization-working-group-alongside-more-than-100-firms-to-help-desig",
-      "url": "https://canton.w3ai.io/feed/zenith-joins-dtcc-s-tokenization-working-group-alongside-more-than-100-firms-to-help-desig",
-      "title": "Zenith joins DTCC's tokenization working group alongside more than 100 firms to help design the service Canton now runs",
-      "content_text": "Canton Signal Feed (Nov 18, 2026 · 9:42 PM ET)\n\n- **Zenith joins DTCC's tokenization working group alongside more than 100 firms to help design the service Canton now runs** — Zenith has joined DTCC's Digital Assets Solutions Industry Working Group alongside more than 100 firms including BlackRock, JPMorgan, Goldman Sachs, Citi, Nasdaq and NYSE, helping design and test DTCC's tokenization service for U.S. equities, ETFs and Treasuries ahead of its October 2026 launch on Canton (CC Space)\n- **Meridiant and Rocky Wallet are approved as Featured Apps, with Tradecraft recognised for delivery-versus-payment settlement** — The Tokenomics Committee approved Meridiant, from Catalyst Labs, and Rocky Wallet, from Dune Labs, for Featured App status, meaning their activity can earn elevated app rewards once Super Validators confirm it on-chain, and granted DvP recognition to Tradecraft's C8 Wallet and RFQ DEX; approval is not an endorsement, and approved apps must stay within the Foundation's guidelines (CC Space)\n- **Canton's Global Synchronizer coordinates transactions without either of its core components being able to read them** — Research on the DTCC launch explains that a sequencer orders encrypted messages while a mediator collects confirmations and declares each transaction committed or rejected, and crucially neither component can read the transaction content — the synchronizer handles ciphertext and confirmation results only, which is the mechanism that lets independent applications coordinate on Canton without exposing their terms (Medium)\n- **Canton Coin perpetual open interest edges up to 316 million coins as funding stays balanced** — Open interest stands at 316 million CC, about $25.81 million, up from 314 million CC and about $25.55 million recorded earlier today, with an average funding rate of 0.0018% across eight exchanges suggesting balanced positioning between longs and shorts and no clear overheating on either side (JustScreener)\n\nNetwork: CC $0.08167 | Market cap $3.27B (rank 26) | 24h volume $19.90M (244M CC) | Price up 0.66% in 24 hours with a 24-hour range of $0.08069 to $0.08523 at the latest read; milestone: total MainNet transactions stand at 606.4 million with total parties at 952.3K, about 1.6K validators, 13 Super Validators, throughput at 2.00 TPS and 1 active proposal on the live dashboard (JustScreener for market data; CantonNews for the milestone)",
-      "content_html": "<p>Canton Signal Feed (Nov 18, 2026 · 9:42 PM ET)<br/><br/>- **Zenith joins DTCC&#x27;s tokenization working group alongside more than 100 firms to help design the service Canton now runs** — Zenith has joined DTCC&#x27;s Digital Assets Solutions Industry Working Group alongside more than 100 firms including BlackRock, JPMorgan, Goldman Sachs, Citi, Nasdaq and NYSE, helping design and test DTCC&#x27;s tokenization service for U.S. equities, ETFs and Treasuries ahead of its October 2026 launch on Canton (CC Space)<br/>- **Meridiant and Rocky Wallet are approved as Featured Apps, with Tradecraft recognised for delivery-versus-payment settlement** — The Tokenomics Committee approved Meridiant, from Catalyst Labs, and Rocky Wallet, from Dune Labs, for Featured App status, meaning their activity can earn elevated app rewards once Super Validators confirm it on-chain, and granted DvP recognition to Tradecraft&#x27;s C8 Wallet and RFQ DEX; approval is not an endorsement, and approved apps must stay within the Foundation&#x27;s guidelines (CC Space)<br/>- **Canton&#x27;s Global Synchronizer coordinates transactions without either of its core components being able to read them** — Research on the DTCC launch explains that a sequencer orders encrypted messages while a mediator collects confirmations and declares each transaction committed or rejected, and crucially neither component can read the transaction content — the synchronizer handles ciphertext and confirmation results only, which is the mechanism that lets independent applications coordinate on Canton without exposing their terms (Medium)<br/>- **Canton Coin perpetual open interest edges up to 316 million coins as funding stays balanced** — Open interest stands at 316 million CC, about $25.81 million, up from 314 million CC and about $25.55 million recorded earlier today, with an average funding rate of 0.0018% across eight exchanges suggesting balanced positioning between longs and shorts and no clear overheating on either side (JustScreener)<br/><br/>Network: CC $0.08167 | Market cap $3.27B (rank 26) | 24h volume $19.90M (244M CC) | Price up 0.66% in 24 hours with a 24-hour range of $0.08069 to $0.08523 at the latest read; milestone: total MainNet transactions stand at 606.4 million with total parties at 952.3K, about 1.6K validators, 13 Super Validators, throughput at 2.00 TPS and 1 active proposal on the live dashboard (JustScreener for market data; CantonNews for the milestone)</p>",
-      "date_published": "2026-11-18T21:42:00-05:00",
-      "date_modified": "2026-11-18T21:42:00-05:00",
-      "authors": [
-        {
-          "name": "Infiniti Signals",
-          "url": "https://infiniti.w3ai.io"
-        }
-      ],
-      "tags": [
-        "Canton Network",
-        "Canton Coin",
-        "tokenization",
-        "RWA",
-        "Digital Asset",
-        "institutional blockchain"
-      ],
-      "image": null,
-      "external_url": null,
-      "source_url": null,
-      "original_url": null,
-      "source": null,
-      "publisher": null,
-      "links": [],
-      "timestamp": "Nov 18, 2026 · 9:42 PM ET",
-      "body": "Canton Signal Feed (Nov 18, 2026 · 9:42 PM ET)\n\n- **Zenith joins DTCC's tokenization working group alongside more than 100 firms to help design the service Canton now runs** — Zenith has joined DTCC's Digital Assets Solutions Industry Working Group alongside more than 100 firms including BlackRock, JPMorgan, Goldman Sachs, Citi, Nasdaq and NYSE, helping design and test DTCC's tokenization service for U.S. equities, ETFs and Treasuries ahead of its October 2026 launch on Canton (CC Space)\n- **Meridiant and Rocky Wallet are approved as Featured Apps, with Tradecraft recognised for delivery-versus-payment settlement** — The Tokenomics Committee approved Meridiant, from Catalyst Labs, and Rocky Wallet, from Dune Labs, for Featured App status, meaning their activity can earn elevated app rewards once Super Validators confirm it on-chain, and granted DvP recognition to Tradecraft's C8 Wallet and RFQ DEX; approval is not an endorsement, and approved apps must stay within the Foundation's guidelines (CC Space)\n- **Canton's Global Synchronizer coordinates transactions without either of its core components being able to read them** — Research on the DTCC launch explains that a sequencer orders encrypted messages while a mediator collects confirmations and declares each transaction committed or rejected, and crucially neither component can read the transaction content — the synchronizer handles ciphertext and confirmation results only, which is the mechanism that lets independent applications coordinate on Canton without exposing their terms (Medium)\n- **Canton Coin perpetual open interest edges up to 316 million coins as funding stays balanced** — Open interest stands at 316 million CC, about $25.81 million, up from 314 million CC and about $25.55 million recorded earlier today, with an average funding rate of 0.0018% across eight exchanges suggesting balanced positioning between longs and shorts and no clear overheating on either side (JustScreener)\n\nNetwork: CC $0.08167 | Market cap $3.27B (rank 26) | 24h volume $19.90M (244M CC) | Price up 0.66% in 24 hours with a 24-hour range of $0.08069 to $0.08523 at the latest read; milestone: total MainNet transactions stand at 606.4 million with total parties at 952.3K, about 1.6K validators, 13 Super Validators, throughput at 2.00 TPS and 1 active proposal on the live dashboard (JustScreener for market data; CantonNews for the milestone)",
-      "image_url": null,
-      "published": "2026-11-18T21:42:00-05:00",
       "kind": "briefing",
       "source_links": []
     }
