@@ -29,8 +29,87 @@
   "refresh_interval_minutes": 15,
   "page_refresh_seconds": 60,
   "generator": "Canton Signal Feed briefing pipeline (Infiniti Signals)",
-  "updated": "2026-12-10T05:36:00-05:00",
+  "updated": "2026-12-10T05:51:00-05:00",
   "items": [
+    {
+      "id": "canton-2026-12-10_0551-est",
+      "slug": "fairmint-moves-800m-in-equity-records-from-base-to-canton",
+      "url": "https://canton.w3ai.io/feed/fairmint-moves-800m-in-equity-records-from-base-to-canton",
+      "title": "Fairmint moves $800M in equity records from Base to Canton",
+      "content_text": "Canton Signal Feed (Dec 10, 2026 · 5:51 AM ET)\n\n- **Fairmint moves $800M in equity records from Base to Canton** — Fairmint moved customer equity records representing about $800 million from Base to Canton after larger companies objected that corporate actions would be visible on a public chain, CEO Joris Delanoue said on December 6; on Canton, Fairmint's Open Cap Table Protocol limits each record to the issuer, transfer agent, holder and other authorised observers entitled to see it (Ad Hoc News)\n- **Tori brings synthetic dollar trUSD and staked strUSD to Canton** — Tori launched trUSD, its synthetic dollar, and strUSD, its staked version earning variable rewards, on Canton on December 8; eligible holders bridge either token from Ethereum, where the matching token is locked one-to-one and minting and redemption of trUSD stay, Digital Asset's DA Registry handles issuance on Canton, and US persons are excluded from both products (CantonNews)\n- **Kora passes 20 million trades across its Canton markets** — Kora says its Canton markets have passed 20 million trades since launch, spanning bitcoin, ether, tokenized gold and silver, and Canton Coin; the count is a lifetime trade total, distinct from the venue's earlier $500 million figure, which measured the value traded (CantonNews)\n- **Temple trades $13.4M in 24h, 66.5% of Canton spot volume** — Temple traded $13.4 million in the last 24 hours as of the December 10 read, 66.5% of the spot volume Canton decentralised exchanges report, with $93.8 million traded over seven days and $4.2 million of depth within 1% of mid across its eight order books (Canton Venues)\n\nNetwork: Canton Coin (CC) trades at $0.070434, with a market cap of $2.83 billion and 24-hour trading volume of $10.26 million, up 4.92% in 24 hours, with circulating supply of 40.19 billion CC (BitGo).\n\nOriginal sources:\nAd Hoc News: https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474\nCantonNews: https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton\nCantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments\nCanton Venues: https://cantonvenues.com/venues/temple/\nBitGo: https://www.bitgo.com/coins/canton/",
+      "content_html": "<p>Canton Signal Feed (Dec 10, 2026 · 5:51 AM ET)<br/><br/>- **Fairmint moves $800M in equity records from Base to Canton** — Fairmint moved customer equity records representing about $800 million from Base to Canton after larger companies objected that corporate actions would be visible on a public chain, CEO Joris Delanoue said on December 6; on Canton, Fairmint&#x27;s Open Cap Table Protocol limits each record to the issuer, transfer agent, holder and other authorised observers entitled to see it (Ad Hoc News)<br/>- **Tori brings synthetic dollar trUSD and staked strUSD to Canton** — Tori launched trUSD, its synthetic dollar, and strUSD, its staked version earning variable rewards, on Canton on December 8; eligible holders bridge either token from Ethereum, where the matching token is locked one-to-one and minting and redemption of trUSD stay, Digital Asset&#x27;s DA Registry handles issuance on Canton, and US persons are excluded from both products (CantonNews)<br/>- **Kora passes 20 million trades across its Canton markets** — Kora says its Canton markets have passed 20 million trades since launch, spanning bitcoin, ether, tokenized gold and silver, and Canton Coin; the count is a lifetime trade total, distinct from the venue&#x27;s earlier $500 million figure, which measured the value traded (CantonNews)<br/>- **Temple trades $13.4M in 24h, 66.5% of Canton spot volume** — Temple traded $13.4 million in the last 24 hours as of the December 10 read, 66.5% of the spot volume Canton decentralised exchanges report, with $93.8 million traded over seven days and $4.2 million of depth within 1% of mid across its eight order books (Canton Venues)<br/><br/>Network: Canton Coin (CC) trades at $0.070434, with a market cap of $2.83 billion and 24-hour trading volume of $10.26 million, up 4.92% in 24 hours, with circulating supply of 40.19 billion CC (BitGo).<br/><br/>Original sources:<br/>Ad Hoc News: https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474<br/>CantonNews: https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton<br/>CantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments<br/>Canton Venues: https://cantonvenues.com/venues/temple/<br/>BitGo: https://www.bitgo.com/coins/canton/</p>",
+      "date_published": "2026-12-10T05:51:00-05:00",
+      "date_modified": "2026-12-10T05:51:00-05:00",
+      "authors": [
+        {
+          "name": "Infiniti Signals",
+          "url": "https://infiniti.w3ai.io"
+        }
+      ],
+      "tags": [
+        "Canton Network",
+        "Canton Coin",
+        "tokenization",
+        "RWA",
+        "Digital Asset",
+        "institutional blockchain"
+      ],
+      "image": null,
+      "external_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474",
+      "original_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474",
+      "source": "Ad Hoc News",
+      "publisher": "Ad Hoc News",
+      "links": [
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Venues",
+          "url": "https://cantonvenues.com/venues/temple/"
+        },
+        {
+          "source": "BitGo",
+          "url": "https://www.bitgo.com/coins/canton/"
+        }
+      ],
+      "timestamp": "Dec 10, 2026 · 5:51 AM ET",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 5:51 AM ET)\n\n- **Fairmint moves $800M in equity records from Base to Canton** — Fairmint moved customer equity records representing about $800 million from Base to Canton after larger companies objected that corporate actions would be visible on a public chain, CEO Joris Delanoue said on December 6; on Canton, Fairmint's Open Cap Table Protocol limits each record to the issuer, transfer agent, holder and other authorised observers entitled to see it (Ad Hoc News)\n- **Tori brings synthetic dollar trUSD and staked strUSD to Canton** — Tori launched trUSD, its synthetic dollar, and strUSD, its staked version earning variable rewards, on Canton on December 8; eligible holders bridge either token from Ethereum, where the matching token is locked one-to-one and minting and redemption of trUSD stay, Digital Asset's DA Registry handles issuance on Canton, and US persons are excluded from both products (CantonNews)\n- **Kora passes 20 million trades across its Canton markets** — Kora says its Canton markets have passed 20 million trades since launch, spanning bitcoin, ether, tokenized gold and silver, and Canton Coin; the count is a lifetime trade total, distinct from the venue's earlier $500 million figure, which measured the value traded (CantonNews)\n- **Temple trades $13.4M in 24h, 66.5% of Canton spot volume** — Temple traded $13.4 million in the last 24 hours as of the December 10 read, 66.5% of the spot volume Canton decentralised exchanges report, with $93.8 million traded over seven days and $4.2 million of depth within 1% of mid across its eight order books (Canton Venues)\n\nNetwork: Canton Coin (CC) trades at $0.070434, with a market cap of $2.83 billion and 24-hour trading volume of $10.26 million, up 4.92% in 24 hours, with circulating supply of 40.19 billion CC (BitGo).\n\nOriginal sources:\nAd Hoc News: https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474\nCantonNews: https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton\nCantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments\nCanton Venues: https://cantonvenues.com/venues/temple/\nBitGo: https://www.bitgo.com/coins/canton/",
+      "image_url": null,
+      "published": "2026-12-10T05:51:00-05:00",
+      "kind": "briefing",
+      "source_links": [
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Venues",
+          "url": "https://cantonvenues.com/venues/temple/"
+        },
+        {
+          "source": "BitGo",
+          "url": "https://www.bitgo.com/coins/canton/"
+        }
+      ]
+    },
     {
       "id": "canton-2026-12-10_0536-est",
       "slug": "tritemius-swap-contest-draws-27-canton-projects-3-500-swaps",
@@ -8241,43 +8320,6 @@
       "body": "Canton Signal Feed (Nov 18, 2026 · 9:42 PM ET)\n\n- **Zenith joins DTCC's tokenization working group alongside more than 100 firms to help design the service Canton now runs** — Zenith has joined DTCC's Digital Assets Solutions Industry Working Group alongside more than 100 firms including BlackRock, JPMorgan, Goldman Sachs, Citi, Nasdaq and NYSE, helping design and test DTCC's tokenization service for U.S. equities, ETFs and Treasuries ahead of its October 2026 launch on Canton (CC Space)\n- **Meridiant and Rocky Wallet are approved as Featured Apps, with Tradecraft recognised for delivery-versus-payment settlement** — The Tokenomics Committee approved Meridiant, from Catalyst Labs, and Rocky Wallet, from Dune Labs, for Featured App status, meaning their activity can earn elevated app rewards once Super Validators confirm it on-chain, and granted DvP recognition to Tradecraft's C8 Wallet and RFQ DEX; approval is not an endorsement, and approved apps must stay within the Foundation's guidelines (CC Space)\n- **Canton's Global Synchronizer coordinates transactions without either of its core components being able to read them** — Research on the DTCC launch explains that a sequencer orders encrypted messages while a mediator collects confirmations and declares each transaction committed or rejected, and crucially neither component can read the transaction content — the synchronizer handles ciphertext and confirmation results only, which is the mechanism that lets independent applications coordinate on Canton without exposing their terms (Medium)\n- **Canton Coin perpetual open interest edges up to 316 million coins as funding stays balanced** — Open interest stands at 316 million CC, about $25.81 million, up from 314 million CC and about $25.55 million recorded earlier today, with an average funding rate of 0.0018% across eight exchanges suggesting balanced positioning between longs and shorts and no clear overheating on either side (JustScreener)\n\nNetwork: CC $0.08167 | Market cap $3.27B (rank 26) | 24h volume $19.90M (244M CC) | Price up 0.66% in 24 hours with a 24-hour range of $0.08069 to $0.08523 at the latest read; milestone: total MainNet transactions stand at 606.4 million with total parties at 952.3K, about 1.6K validators, 13 Super Validators, throughput at 2.00 TPS and 1 active proposal on the live dashboard (JustScreener for market data; CantonNews for the milestone)",
       "image_url": null,
       "published": "2026-11-18T21:42:00-05:00",
-      "kind": "briefing",
-      "source_links": []
-    },
-    {
-      "id": "canton-2026-11-18_2112-est",
-      "slug": "dtcc-s-canton-tokenization-pilot-runs-under-an-sec-no-action-letter-that-keeps-tokenized-e",
-      "url": "https://canton.w3ai.io/feed/dtcc-s-canton-tokenization-pilot-runs-under-an-sec-no-action-letter-that-keeps-tokenized-e",
-      "title": "DTCC's Canton tokenization pilot runs under an SEC no-action letter that keeps tokenized entitlements outside DTC's collateral calculations",
-      "content_text": "Canton Signal Feed (Nov 18, 2026 · 9:12 PM ET)\n\n- **DTCC's Canton tokenization pilot runs under an SEC no-action letter that keeps tokenized entitlements outside DTC's collateral calculations** — The staff relief, dated December 11, 2025, lets DTC participants record security entitlements on distributed ledger technology as Tokenized Entitlements covering Russell 1000 stocks, major-index ETFs and Treasuries, with the tokens keeping the same ownership rights and investor protections as the underlying securities but carrying no collateral or settlement value for DTC's Net Debit Cap or Collateral Monitor; the relief is withdrawn three years from the date DTC launched the service, 24X Exchange has filed rules referencing the pilot, and the service itself went live on October 28, 2026 on Canton and DTCC's private Besu network with 34 eligible securities representing about $30 trillion and 20 participants signed at launch (EDS Tokenized Securities Rails)\n- **Goldman Sachs, Hong Kong FMI Services and Moody's Ratings sit on the Global Synchronizer Foundation, taking its membership past 30 participants** — The three joined the Foundation that governs the Global Synchronizer alongside participants including Broadridge, Tradeweb and Digital Asset, with the Linux Foundation supporting the Foundation under an open governance model; Goldman Sachs digital assets head Mathew McDermott tied the seat to the bank's work on blockchain innovation in regulated markets, Moody's Ratings digital economy head Fabian Astic tied it to helping market participants assess digital finance risks and opportunities, and Foundation chair Jorgen Ouaknine of Euroclear chairs the body (Mondo Visione)\n- **Canton Foundation's Daml 3 developer certification is live, with free self-paced courses and a $150 exam** — The programme, launched November 10, certifies practical mastery of Daml 3 and Canton 3.x, testing whether developers can apply Canton's authorisation and privacy principles — controlling who may act on a contract and who may see its terms — in production applications for regulated markets; existing Daml 2 developers can migrate their skills and codebases to the current stack, and Foundation chief operating officer Amanda Martin said the standard is meant to give financial institutions confidence that the applications they rely on are built by developers who understand regulated-market requirements (MarsBit)\n- **Ledger data shows the biggest Canton names barely bought network traffic in the month around the DTCC go-live, a CCTools analysis finds** — Reading Canton Scan traffic purchases from October 6 to November 7, the analysis finds a DTCC node bought traffic once, on October 26, paying 787,155 Canton Coin (about $79,000, roughly 5% of that day's burn), while HSBC, Franklin Templeton, Tradeweb, Goldman Sachs and Broadridge nodes bought no traffic at all in the window; network-wide burning held at about 15 million Canton Coin a day after the go-live, four nodes — Temple, Kora, Cantor8 and Obsidian — account for 87.5% of all traffic burn, and minting of about 21.9 million Canton Coin a day against about 15.2 million burned left net new supply of about 6.7 million a day, a gap the analysis says regular institutional traffic purchases or a daily burn that catches up with minting would need to close (CCTools)\n\nNetwork: CC $0.08196 | Market cap $3.28B (rank 22) | 24h volume $7.89M spot and $17.85M futures | Circulating supply about 40.08B CC, down 0.24% in 24 hours with a 24-hour range of $0.08101 to $0.08556 at the latest read; milestone: applications supported by Canton currently process more than $6 trillion in on-chain assets (CoinGlass for market data; Canton Foundation for the milestone)",
-      "content_html": "<p>Canton Signal Feed (Nov 18, 2026 · 9:12 PM ET)<br/><br/>- **DTCC&#x27;s Canton tokenization pilot runs under an SEC no-action letter that keeps tokenized entitlements outside DTC&#x27;s collateral calculations** — The staff relief, dated December 11, 2025, lets DTC participants record security entitlements on distributed ledger technology as Tokenized Entitlements covering Russell 1000 stocks, major-index ETFs and Treasuries, with the tokens keeping the same ownership rights and investor protections as the underlying securities but carrying no collateral or settlement value for DTC&#x27;s Net Debit Cap or Collateral Monitor; the relief is withdrawn three years from the date DTC launched the service, 24X Exchange has filed rules referencing the pilot, and the service itself went live on October 28, 2026 on Canton and DTCC&#x27;s private Besu network with 34 eligible securities representing about $30 trillion and 20 participants signed at launch (EDS Tokenized Securities Rails)<br/>- **Goldman Sachs, Hong Kong FMI Services and Moody&#x27;s Ratings sit on the Global Synchronizer Foundation, taking its membership past 30 participants** — The three joined the Foundation that governs the Global Synchronizer alongside participants including Broadridge, Tradeweb and Digital Asset, with the Linux Foundation supporting the Foundation under an open governance model; Goldman Sachs digital assets head Mathew McDermott tied the seat to the bank&#x27;s work on blockchain innovation in regulated markets, Moody&#x27;s Ratings digital economy head Fabian Astic tied it to helping market participants assess digital finance risks and opportunities, and Foundation chair Jorgen Ouaknine of Euroclear chairs the body (Mondo Visione)<br/>- **Canton Foundation&#x27;s Daml 3 developer certification is live, with free self-paced courses and a $150 exam** — The programme, launched November 10, certifies practical mastery of Daml 3 and Canton 3.x, testing whether developers can apply Canton&#x27;s authorisation and privacy principles — controlling who may act on a contract and who may see its terms — in production applications for regulated markets; existing Daml 2 developers can migrate their skills and codebases to the current stack, and Foundation chief operating officer Amanda Martin said the standard is meant to give financial institutions confidence that the applications they rely on are built by developers who understand regulated-market requirements (MarsBit)<br/>- **Ledger data shows the biggest Canton names barely bought network traffic in the month around the DTCC go-live, a CCTools analysis finds** — Reading Canton Scan traffic purchases from October 6 to November 7, the analysis finds a DTCC node bought traffic once, on October 26, paying 787,155 Canton Coin (about $79,000, roughly 5% of that day&#x27;s burn), while HSBC, Franklin Templeton, Tradeweb, Goldman Sachs and Broadridge nodes bought no traffic at all in the window; network-wide burning held at about 15 million Canton Coin a day after the go-live, four nodes — Temple, Kora, Cantor8 and Obsidian — account for 87.5% of all traffic burn, and minting of about 21.9 million Canton Coin a day against about 15.2 million burned left net new supply of about 6.7 million a day, a gap the analysis says regular institutional traffic purchases or a daily burn that catches up with minting would need to close (CCTools)<br/><br/>Network: CC $0.08196 | Market cap $3.28B (rank 22) | 24h volume $7.89M spot and $17.85M futures | Circulating supply about 40.08B CC, down 0.24% in 24 hours with a 24-hour range of $0.08101 to $0.08556 at the latest read; milestone: applications supported by Canton currently process more than $6 trillion in on-chain assets (CoinGlass for market data; Canton Foundation for the milestone)</p>",
-      "date_published": "2026-11-18T21:12:00-05:00",
-      "date_modified": "2026-11-18T21:12:00-05:00",
-      "authors": [
-        {
-          "name": "Infiniti Signals",
-          "url": "https://infiniti.w3ai.io"
-        }
-      ],
-      "tags": [
-        "Canton Network",
-        "Canton Coin",
-        "tokenization",
-        "RWA",
-        "Digital Asset",
-        "institutional blockchain"
-      ],
-      "image": null,
-      "external_url": null,
-      "source_url": null,
-      "original_url": null,
-      "source": null,
-      "publisher": null,
-      "links": [],
-      "timestamp": "Nov 18, 2026 · 9:12 PM ET",
-      "body": "Canton Signal Feed (Nov 18, 2026 · 9:12 PM ET)\n\n- **DTCC's Canton tokenization pilot runs under an SEC no-action letter that keeps tokenized entitlements outside DTC's collateral calculations** — The staff relief, dated December 11, 2025, lets DTC participants record security entitlements on distributed ledger technology as Tokenized Entitlements covering Russell 1000 stocks, major-index ETFs and Treasuries, with the tokens keeping the same ownership rights and investor protections as the underlying securities but carrying no collateral or settlement value for DTC's Net Debit Cap or Collateral Monitor; the relief is withdrawn three years from the date DTC launched the service, 24X Exchange has filed rules referencing the pilot, and the service itself went live on October 28, 2026 on Canton and DTCC's private Besu network with 34 eligible securities representing about $30 trillion and 20 participants signed at launch (EDS Tokenized Securities Rails)\n- **Goldman Sachs, Hong Kong FMI Services and Moody's Ratings sit on the Global Synchronizer Foundation, taking its membership past 30 participants** — The three joined the Foundation that governs the Global Synchronizer alongside participants including Broadridge, Tradeweb and Digital Asset, with the Linux Foundation supporting the Foundation under an open governance model; Goldman Sachs digital assets head Mathew McDermott tied the seat to the bank's work on blockchain innovation in regulated markets, Moody's Ratings digital economy head Fabian Astic tied it to helping market participants assess digital finance risks and opportunities, and Foundation chair Jorgen Ouaknine of Euroclear chairs the body (Mondo Visione)\n- **Canton Foundation's Daml 3 developer certification is live, with free self-paced courses and a $150 exam** — The programme, launched November 10, certifies practical mastery of Daml 3 and Canton 3.x, testing whether developers can apply Canton's authorisation and privacy principles — controlling who may act on a contract and who may see its terms — in production applications for regulated markets; existing Daml 2 developers can migrate their skills and codebases to the current stack, and Foundation chief operating officer Amanda Martin said the standard is meant to give financial institutions confidence that the applications they rely on are built by developers who understand regulated-market requirements (MarsBit)\n- **Ledger data shows the biggest Canton names barely bought network traffic in the month around the DTCC go-live, a CCTools analysis finds** — Reading Canton Scan traffic purchases from October 6 to November 7, the analysis finds a DTCC node bought traffic once, on October 26, paying 787,155 Canton Coin (about $79,000, roughly 5% of that day's burn), while HSBC, Franklin Templeton, Tradeweb, Goldman Sachs and Broadridge nodes bought no traffic at all in the window; network-wide burning held at about 15 million Canton Coin a day after the go-live, four nodes — Temple, Kora, Cantor8 and Obsidian — account for 87.5% of all traffic burn, and minting of about 21.9 million Canton Coin a day against about 15.2 million burned left net new supply of about 6.7 million a day, a gap the analysis says regular institutional traffic purchases or a daily burn that catches up with minting would need to close (CCTools)\n\nNetwork: CC $0.08196 | Market cap $3.28B (rank 22) | 24h volume $7.89M spot and $17.85M futures | Circulating supply about 40.08B CC, down 0.24% in 24 hours with a 24-hour range of $0.08101 to $0.08556 at the latest read; milestone: applications supported by Canton currently process more than $6 trillion in on-chain assets (CoinGlass for market data; Canton Foundation for the milestone)",
-      "image_url": null,
-      "published": "2026-11-18T21:12:00-05:00",
       "kind": "briefing",
       "source_links": []
     }
