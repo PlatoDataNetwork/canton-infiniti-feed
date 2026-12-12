@@ -1,10 +1,1204 @@
 {
   "items": [
     {
+      "id": "canton-2026-12-12_1421-est",
+      "slug": "lock-transfer-minimum-falls-to-100-cc-as-vote-takes-effect",
+      "title": "Lock transfer minimum falls to 100 CC as vote takes effect",
+      "body": "Canton Signal Feed (Dec 12, 2026 · 2:21 PM ET)\n\n- **Lock transfer minimum falls to 100 CC as vote takes effect** — The Super Validator proposal temporarily cutting the minimum amount per governance lock transfer from 10,000 CC to 100 CC has taken effect, with CCTools' latest read recording it as executed after its December 12, 19:00 UTC decision time, carrying the 13 votes for and none against it held at the threshold; the Tokenomics Committee change supports testing and custodian integration during the transition to onchain locking under CIP-0127, leaves total locking requirements and compliance deadlines unchanged, and the standard 10,000 CC minimum will be restored after the transition period (CCTools)\n- **Circle Reserve app heads to Dec 15 Canton decision** — Super Validators are set to decide on December 15 on featuring the circle-reserve party as an app, in a Canton Foundation request opened on December 8; the party covers Circle Mint, which provides an institutional on- and off-ramp for native USDC on Canton and mints the stablecoin, and the ballot has reached its threshold with 13 votes for and none against, so it takes effect at 18:34 UTC on December 15 if the votes hold (CCTools)\n- **DamlForge first milestone falls short at 40% in fund vote** — Noders' DamlForge, which tests whether developers can write contracts in a Python-like language and compile them into Daml, saw the December 10 ballot on its first Canton Development Fund milestone close with two of five eligible voters in favour and the other three not voting, leaving support at 40% against the 51% threshold, so the milestone was not accepted even though no voter opposed it (CantonNews)\n- **Canton Coin funding narrows to -0.0040% as shorts cover** — CoinGlass's live read puts the open-interest-weighted funding rate at -0.0040%, about -4.4% annualised with shorts paying longs, far narrower than the -0.0404% recorded on December 10, with open interest at $30.48 million, futures volume of $6.75 million against spot volume of $2.66 million, and 24-hour liquidations of just $196, mostly shorts (CoinGlass)\n\nNetwork: Canton Coin (CC) trades at $0.07035, with a market cap of $2.83 billion and 24-hour trading volume of $4.57 million, up 1.94% in 24 hours, with circulating supply of 40.21 billion CC (The Block).\n\nOriginal sources:\nCCTools: https://cctools.network/governance?status=all&q=006e6833cb9065393215e7554d3abfd0a0fc84d267f9926ccfc6c70f7088351fd0ca121220e9fa9e80cdcc43c11422e4663c\nCantonNews: https://cantonnews.org/canton-developer-roundup-equilibrium-proposes-a-health-check-for-validators\nCoinGlass: https://www.coinglass.com/currencies/CC\nThe Block: https://www.theblock.co/price/canton",
+      "timestamp": "2026-12-12T14:21:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/lock-transfer-minimum-falls-to-100-cc-as-vote-takes-effect",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=006e6833cb9065393215e7554d3abfd0a0fc84d267f9926ccfc6c70f7088351fd0ca121220e9fa9e80cdcc43c11422e4663c"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-developer-roundup-equilibrium-proposes-a-health-check-for-validators"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ],
+      "external_url": "https://cctools.network/governance?status=all&q=006e6833cb9065393215e7554d3abfd0a0fc84d267f9926ccfc6c70f7088351fd0ca121220e9fa9e80cdcc43c11422e4663c",
+      "source_url": "https://cctools.network/governance?status=all&q=006e6833cb9065393215e7554d3abfd0a0fc84d267f9926ccfc6c70f7088351fd0ca121220e9fa9e80cdcc43c11422e4663c",
+      "original_url": "https://cctools.network/governance?status=all&q=006e6833cb9065393215e7554d3abfd0a0fc84d267f9926ccfc6c70f7088351fd0ca121220e9fa9e80cdcc43c11422e4663c",
+      "source": "CCTools",
+      "publisher": "CCTools",
+      "links": [
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=006e6833cb9065393215e7554d3abfd0a0fc84d267f9926ccfc6c70f7088351fd0ca121220e9fa9e80cdcc43c11422e4663c"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-developer-roundup-equilibrium-proposes-a-health-check-for-validators"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-12_0051-est",
+      "slug": "rex-osprey-moves-canton-etf-effective-date-to-jan-8",
+      "title": "REX-Osprey moves Canton ETF effective date to Jan 8",
+      "body": "Canton Signal Feed (Dec 12, 2026 · 12:51 AM ET)\n\n- **REX-Osprey moves Canton ETF effective date to Jan 8** — ETF Opportunities Trust moved the effective date for a registration amendment for the proposed REX-Osprey Canton Coin ETF to January 8, 2027, in a December 10 filing with the US Securities and Exchange Commission, one day before the previous December 11 date was due; the filing states its sole purpose is to designate the new date for the same amendment, gives no date for an exchange to begin trading the shares and contains no SEC approval decision (CantonNews)\n- **LSEG, Broadridge bring 24/7 bank cash to Canton repo** — LSEG and Broadridge announced on December 10 that LSEG's Digital Settlement House, DiSH, will be integrated into Broadridge's Distributed Ledger Repo platform, giving eligible clients commercial bank money that moves around the clock to settle supported repo trades onchain, and that Broadridge's DLX platform will connect to LSEG's Digital Securities Depository to orchestrate repo and collateral workflows, starting with digitally native fixed income including UK government bonds, with digital twins of traditional assets to follow subject to regulatory approval (LSEG)\n- **Equilibrium seeks 5.76M CC for validator health tool** — Equilibrium submitted a Canton Development Fund proposal on December 10 merging four earlier requests into one Canton Validator Reliability Suite, a single open-source read-only command that checks a running validator's metrics, traffic and Canton Coin runway, configuration drift and recovery readiness against published references; the request is 3.455 million CC for engineering plus up to 2.305 million CC tied to qualifying organisations adopting the tool, with six months of engineering, an adoption window through month 12 and maintenance priced separately (Canton Development Fund)\n\nNetwork: Canton Coin (CC) trades at $0.069285, with a market cap of $2.79 billion and 24-hour trading volume of $7.00 million, up 1.20% in 24 hours, with circulating supply of 40.20 billion CC (Bybit).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8\nLSEG: https://www.lseg.com/en/media-centre/press-releases/2026/lseg-and-broadridge-announce-strategic-collaboration-to-advance-onchain-capital-markets\nCanton Development Fund: https://github.com/canton-foundation/canton-dev-fund/pull/1363\nBybit: https://www.bybit.global/en/price/canton-network/",
+      "timestamp": "2026-12-12T00:51:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/rex-osprey-moves-canton-etf-effective-date-to-jan-8",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8"
+        },
+        {
+          "source": "LSEG",
+          "url": "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-and-broadridge-announce-strategic-collaboration-to-advance-onchain-capital-markets"
+        },
+        {
+          "source": "Canton Development Fund",
+          "url": "https://github.com/canton-foundation/canton-dev-fund/pull/1363"
+        },
+        {
+          "source": "Bybit",
+          "url": "https://www.bybit.global/en/price/canton-network/"
+        }
+      ],
+      "external_url": "https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8",
+      "source_url": "https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8",
+      "original_url": "https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/rex-osprey-moves-effective-date-for-canton-coin-etf-amendment-to-january-8"
+        },
+        {
+          "source": "LSEG",
+          "url": "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-and-broadridge-announce-strategic-collaboration-to-advance-onchain-capital-markets"
+        },
+        {
+          "source": "Canton Development Fund",
+          "url": "https://github.com/canton-foundation/canton-dev-fund/pull/1363"
+        },
+        {
+          "source": "Bybit",
+          "url": "https://www.bybit.global/en/price/canton-network/"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-12_0006-est",
+      "slug": "greywick-runs-canton-test-fully-on-post-quantum-keys",
+      "title": "Greywick runs Canton test fully on post-quantum keys",
+      "body": "Canton Signal Feed (Dec 12, 2026 · 12:06 AM ET)\n\n- **Greywick runs Canton test fully on post-quantum keys** — Greywick Digital ran a private Canton network on the stock open-source Canton 3.8.0 release with ML-DSA-65 as the only signing scheme allowed; the participant, sequencer and mediator each generated and used only ML-DSA-65 keys rooted in ML-DSA-65 namespace keys, and a Daml transaction committed normally with no code changes, with research partner Cantor8 reviewing the setup and the configuration and run script published open source; the test used test keys and no real funds on a private network, not MainNet, ahead of the December 19 MainNet activation (Greywick Digital)\n- **Super Validators approve Fairmint NFT standard CIP-0133** — Canton Network's Super Validators approved CIP-0133 on December 8, giving wallets and applications one shared way to identify, display and handle one-of-a-kind financial assets on Canton's existing token rails; Fairmint TA, Fairmint's SEC-registered transfer agent subsidiary, will first use the standard to give shareholders proof of ownership for shares it records onchain, with Tradeweb, DRW, Digital Asset, MPCH, Valmar, 7Ridge and SBI among the approving voters and Kaiko, Tradecraft and Loop Wallet planning to build on it (GlobeNewswire)\n- **Bloomberg and Kaiko bring licensed data to Canton** — Bloomberg has partnered with Kaiko to provide access to Bloomberg's licensed financial data directly within blockchain ecosystems for institutional players in tokenized real-world asset markets; the inaugural application concentrates on tokenized U.S. Treasurys and repurchase agreement markets functioning on the Canton Network, where Kaiko began its data on-ramp service in August, with the two firms aiming to give participants one shared dataset and cut reconciliation disputes (Bitcoin News Center)\n- **Cancore sets aside 50M CNRX for Genesis points** — Cancore, a cross-chain trading platform built on the Canton Network, announced its Genesis points program on December 10 with an initial rewards pool of 50 million CNRX, or 5% of the planned token supply; all transactions since its April 7, 2026 mainnet launch count toward retroactive points, users can keep earning through onchain trades, cross-chain transfers, liquidity provision and Genesis Voice community tasks, and the first points distribution is scheduled for December 18 with further distributions every Friday (BitValue)\n\nNetwork: Canton Coin (CC) trades at $0.0697, with a market cap of $2.80 billion and 24-hour trading volume of $7.6 million, up 1.69% in 24 hours, with circulating supply of 40.20 billion CC; MainNet's Logical Synchronizer Upgrade adopting protocol version 37 is scheduled today, December 12 (Blockdeck).\n\nOriginal sources:\nGreywick Digital: https://greywick.digital/news/open-ml-dsa-65-test-network-for-canton\nGlobeNewswire: https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html\nBitcoin News Center: https://bitcoinnewscenter.com/unlocking-tokenized-finance-bloomberg-kaikos-on-chain-data-revolution/\nBitValue: https://bitvaluezoo.com/2026/12/11/cancore-sets-aside-5-of-cnrx-supply-for-genesis-points-supertake-and-proto-open-waitlists/\nBlockdeck: https://blockdeck.app/coin/canton-network",
+      "timestamp": "2026-12-12T00:06:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/greywick-runs-canton-test-fully-on-post-quantum-keys",
+      "image": null,
+      "source_links": [
+        {
+          "source": "Greywick Digital",
+          "url": "https://greywick.digital/news/open-ml-dsa-65-test-network-for-canton"
+        },
+        {
+          "source": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html"
+        },
+        {
+          "source": "Bitcoin News Center",
+          "url": "https://bitcoinnewscenter.com/unlocking-tokenized-finance-bloomberg-kaikos-on-chain-data-revolution/"
+        },
+        {
+          "source": "BitValue",
+          "url": "https://bitvaluezoo.com/2026/12/11/cancore-sets-aside-5-of-cnrx-supply-for-genesis-points-supertake-and-proto-open-waitlists/"
+        },
+        {
+          "source": "Blockdeck",
+          "url": "https://blockdeck.app/coin/canton-network"
+        }
+      ],
+      "external_url": "https://greywick.digital/news/open-ml-dsa-65-test-network-for-canton",
+      "source_url": "https://greywick.digital/news/open-ml-dsa-65-test-network-for-canton",
+      "original_url": "https://greywick.digital/news/open-ml-dsa-65-test-network-for-canton",
+      "source": "Greywick Digital",
+      "publisher": "Greywick Digital",
+      "links": [
+        {
+          "source": "Greywick Digital",
+          "url": "https://greywick.digital/news/open-ml-dsa-65-test-network-for-canton"
+        },
+        {
+          "source": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419925/0/en/fairmint-s-open-nft-standard-for-finance-wins-approval-from-canton-super-validators.html"
+        },
+        {
+          "source": "Bitcoin News Center",
+          "url": "https://bitcoinnewscenter.com/unlocking-tokenized-finance-bloomberg-kaikos-on-chain-data-revolution/"
+        },
+        {
+          "source": "BitValue",
+          "url": "https://bitvaluezoo.com/2026/12/11/cancore-sets-aside-5-of-cnrx-supply-for-genesis-points-supertake-and-proto-open-waitlists/"
+        },
+        {
+          "source": "Blockdeck",
+          "url": "https://blockdeck.app/coin/canton-network"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1836-est",
+      "slug": "cip-0133-draft-defines-nft-profile-on-token-standard-v2",
+      "title": "CIP-0133 draft defines NFT profile on Token Standard V2",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 6:36 PM ET)\n\n- **CIP-0133 draft defines NFT profile on Token Standard V2** — The Canton Foundation's CIP repository merged pull request #276 on December 3, adding Fairmint's draft Standards Track CIP-0133: a conforming NFT is a CIP-0112 Holding with an amount of 1.0, one instrument per item, implementing a thin Nft interface, covering item identity, a soulbound mode and content location, with no new transfer protocol; Fairmint's SEC-registered transfer agent intends to issue equity certificates under the profile as its first production use, and the profile remains a draft with no vote or approval recorded (CantonCap)\n- **Canton reference price eases to $0.06792, spread at 3.14%** — All 13 Super Validators updated their Canton Coin price votes on December 10 between 23:04 and 23:08 UTC, setting a median of $0.06792, with the lowest vote at $0.06787 and the highest at $0.07000 from NodeOps, a spread of 3.14%; the median moved down from the $0.068472 recorded in the 5:21 PM edition (CCTools)\n- **Canton DeFi locked value eases to $13.47M in latest read** — DefiLlama's latest December 10 chain read puts Canton total value locked at $13.47 million, down from the $13.52 million recorded in the 4:06 PM edition, with Temple the largest tracked protocol at $8.7 million, Alpend at $1.75 million and Cantex at $1.66 million, and app fees of $5,929 over 24 hours (DefiLlama)\n- **Uber bought and redeemed tokenized fund units on Canton** — Digital Asset said on November 30 that Uber bought units of a tokenized money market fund with tokenized deposits on a Thursday and redeemed part of the position onchain the following Sunday to fund payouts, with Canton settling both legs delivery versus payment; Digital Asset did not name the fund, the deposit issuer or the amounts, and Uber has not commented (CantonCap)\n\nNetwork: Canton Coin (CC) trades at $0.068372, with a market cap of $2.75 billion and 24-hour trading volume of $11.18 million, down 2.02% in 24 hours, with circulating supply of 40.20 billion CC (MarketOrbs).\n\nOriginal sources:\nCantonCap: https://www.cantoncap.cc/news/canton-foundation-merges-cip-0133-draft-defining-an-nft-profile-on-token-standar-6ba9e4\nCCTools: https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf\nDefiLlama: https://defillama.com/chain/canton\nCantonCap: https://www.cantoncap.cc/news/digital-asset-says-uber-used-tokenized-deposits-to-buy-and-redeem-money-market-f-0d88e4\nMarketOrbs: https://marketorbs.com/coins/canton-network",
+      "timestamp": "2026-12-10T18:36:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/cip-0133-draft-defines-nft-profile-on-token-standard-v2",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/canton-foundation-merges-cip-0133-draft-defining-an-nft-profile-on-token-standar-6ba9e4"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        },
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/digital-asset-says-uber-used-tokenized-deposits-to-buy-and-redeem-money-market-f-0d88e4"
+        },
+        {
+          "source": "MarketOrbs",
+          "url": "https://marketorbs.com/coins/canton-network"
+        }
+      ],
+      "external_url": "https://www.cantoncap.cc/news/canton-foundation-merges-cip-0133-draft-defining-an-nft-profile-on-token-standar-6ba9e4",
+      "source_url": "https://www.cantoncap.cc/news/canton-foundation-merges-cip-0133-draft-defining-an-nft-profile-on-token-standar-6ba9e4",
+      "original_url": "https://www.cantoncap.cc/news/canton-foundation-merges-cip-0133-draft-defining-an-nft-profile-on-token-standar-6ba9e4",
+      "source": "CantonCap",
+      "publisher": "CantonCap",
+      "links": [
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/canton-foundation-merges-cip-0133-draft-defining-an-nft-profile-on-token-standar-6ba9e4"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        },
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/digital-asset-says-uber-used-tokenized-deposits-to-buy-and-redeem-money-market-f-0d88e4"
+        },
+        {
+          "source": "MarketOrbs",
+          "url": "https://marketorbs.com/coins/canton-network"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1721-est",
+      "slug": "nasdaq-tokenized-stock-venue-targets-q2-2027-launch",
+      "title": "Nasdaq tokenized stock venue targets Q2 2027 launch",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 5:21 PM ET)\n\n- **Nasdaq tokenized stock venue targets Q2 2027 launch** — Nasdaq plans to launch Latitude ATS, a venue for issuer-sponsored tokenized equities, in the second quarter of 2027 subject to regulatory approval, operated by its LeveL Markets subsidiary and built on Nasdaq Equity Tokens with same-day settlement; BNY and Payward, the parent of Kraken, are expected to serve as the initial settlement counterparties after the three firms completed a proof of concept on the Canton Network simulating cash movements, token transfers and reconciliation between custodians, and Nasdaq says Latitude is designed to operate under existing U.S. securities trading regulations without relying on the SEC's innovation exemption for tokenized securities venues (CoinDesk)\n- **Canton reference price eases to $0.068472, spread 2.23%** — All 13 Super Validators updated their Canton Coin price votes on December 10 between 22:04 and 22:08 UTC, setting a median of $0.068472, with the lowest vote at $0.068470 and the highest at $0.070000 from NodeOps, a spread of 2.23%; the median moved down from the $0.06893 recorded in the 4:06 PM edition (CCTools)\n- **Canton Coin funding deepens to -0.0404% as shorts build** — CoinGlass's live read puts the open-interest-weighted funding rate at -0.0404% (about -44.3% annualised, shorts paying longs), deeper than the -0.0332% recorded in the 4:06 PM edition, with open interest at $30.30 million, futures volume at $20.44 million against spot volume at $7.34 million, and 24-hour liquidations of $17.09K, mostly shorts at $12.72K (CoinGlass)\n- **FTP Tech 350,000 CC x402 milestone awaits committee vote** — Milestone 3 of FTP Tech's Development Fund x402 proposal, carrying a payment of 350,000 CC only upon committee acceptance, was moved to Ready for Vote on December 2; the milestone required 1.85 GB of MainNet network traffic from parties not affiliated with FTP, and FTP reported on November 17 that the target was met through live x402 payments settled between June 15 and September 14, with more than 3,000 distinct paying agents; the figures are FTP's own (CantonCap)\n\nNetwork: Canton Coin (CC) trades at $0.06860, with a market cap of $2.76 billion and 24-hour spot volume of $7.34 million alongside $20.44 million in futures volume, down 1.83% in 24 hours, with circulating supply of 40.20 billion CC (CoinGlass).\n\nOriginal sources:\nCoinDesk: https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board\nCCTools: https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967\nCoinGlass: https://www.coinglass.com/currencies/CC\nCantonCap: https://www.cantoncap.cc/news/canton-foundation-adds-ftp-tech-as-member-after-bringing-x402-payments-and-an-ai-12e3e4",
+      "timestamp": "2026-12-10T17:21:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/nasdaq-tokenized-stock-venue-targets-q2-2027-launch",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/canton-foundation-adds-ftp-tech-as-member-after-bringing-x402-payments-and-an-ai-12e3e4"
+        }
+      ],
+      "external_url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+      "source_url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+      "original_url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+      "source": "CoinDesk",
+      "publisher": "CoinDesk",
+      "links": [
+        {
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "CantonCap",
+          "url": "https://www.cantoncap.cc/news/canton-foundation-adds-ftp-tech-as-member-after-bringing-x402-payments-and-an-ai-12e3e4"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1606-est",
+      "slug": "canton-reference-price-eases-to-0-06893-spread-at-1-58",
+      "title": "Canton reference price eases to $0.06893, spread at 1.58%",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 4:06 PM ET)\n\n- **Canton reference price eases to $0.06893, spread at 1.58%** — All 13 Super Validators updated their Canton Coin price votes on December 10 between 20:04 and 20:08 UTC, setting a median of $0.06893, with the lowest vote at $0.06891 and the highest at $0.07000 from NodeOps, a spread of 1.58%; the median moved down from the $0.06907 recorded in the 1:21 PM edition (CCTools)\n- **Elliptic joins Canton as Supporting Validator for AML checks** — Elliptic has joined the Canton Network as a Supporting Validator and will provide on-chain AML monitoring for Canton Coin and USDC, enabling safer private on-chain stablecoin transactions; Elliptic will also contribute to the Global Synchronizer Foundation as a General Member (Canton Network)\n- **Canton Coin funding moves to -0.0332% as shorts pay longs** — The OI-weighted funding rate for Canton Coin futures stands at -0.0332%, about -36.4% annualised, with open interest at $30.22 million and 24-hour liquidations of $16.41K, mostly shorts at $12.72K; the rate moved from the -0.0309% recorded in the 3:36 PM edition (CoinGlass)\n- **Canton DeFi locked value eases to $13.52M in latest read** — DefiLlama's latest December 10 chain read puts Canton total value locked at $13.52 million, down from the $13.82 million recorded in the 3:06 PM edition, with Temple the largest tracked protocol at $8.73 million and Cantex at $1.66 million (DefiLlama)\n- **Zero Hash goes live with BNY as digital asset sub-custodian** — Zero Hash, which operates a Canton Super Validator and powers Canton Coin and USDC.Canton rails for institutional clients, reported on December 7 that it is live with BNY as a digital asset sub-custodian, extending BNY's digital asset custody solution to qualifying Zero Hash-powered platforms (CCTools)\n\nNetwork: Canton Coin (CC) trades at $0.06834, with a market cap of $2.75 billion and 24-hour spot volume of $7.49 million alongside $20.69 million in futures volume, down 2.06% in 24 hours, with circulating supply of 40.20 billion CC (CoinGlass).\n\nOriginal sources:\nCCTools: https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967\nCanton Network: https://www.canton.network/insights-and-resources/elliptic-joins-canton-network-as-supporting-validator\nCoinGlass: https://www.coinglass.com/currencies/CC\nDefiLlama: https://defillama.com/chain/canton\nCCTools: https://cctools.network/ecosystem/zerohash",
+      "timestamp": "2026-12-10T16:06:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/canton-reference-price-eases-to-0-06893-spread-at-1-58",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967"
+        },
+        {
+          "source": "Canton Network",
+          "url": "https://www.canton.network/insights-and-resources/elliptic-joins-canton-network-as-supporting-validator"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/ecosystem/zerohash"
+        }
+      ],
+      "external_url": "https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967",
+      "source_url": "https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967",
+      "original_url": "https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967",
+      "source": "CCTools",
+      "publisher": "CCTools",
+      "links": [
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=0053537069c0efd231992a7ddc068096868be663225feb76afe2e314e10a1db052ca121220893a8fc6228252fc0cfbaba967"
+        },
+        {
+          "source": "Canton Network",
+          "url": "https://www.canton.network/insights-and-resources/elliptic-joins-canton-network-as-supporting-validator"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/ecosystem/zerohash"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1551-est",
+      "slug": "canborsa-adds-deposits-for-36-assets-across-six-chains",
+      "title": "Canborsa adds deposits for 36 assets across six chains",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 3:51 PM ET)\n\n- **Canborsa adds deposits for 36 assets across six chains** — Canborsa added deposit and withdrawal support for 36 assets across Ethereum, BNB Chain, Arbitrum, Base, Tron and Solana, giving account holders more ways to move funds to and from the venue; the supported assets vary by network (CantonNews)\n- **Canton Venues tallies $156.1M spot in week to Dec 6** — Canton Venues tallied $156.1 million in spot volume from November 30 to December 6 across its tracked venues, down 9% week on week, with Temple holding 70.2% of the total and Kora 23.7% (CC Privacy Club)\n- **Grofty Scan groups Canton daily figures in one explorer** — Grofty Scan groups Canton Coin issuance, burns, validator activity and governance records by UTC day, and its team highlighted its search and export tools on December 2; a consistent daily cutoff matters when comparing the figures with a venue dashboard that updates continuously (CantonNews)\n- **Canton records 658,627 transactions on Dec 9 final read** — The final December 9 record counts 658,627 transactions on Canton, above the 616,896 daily average over the previous seven days (CCTools)\n\nNetwork: Canton Coin (CC) trades at $0.06874, with a market cap of $2.76 billion and 24-hour trading volume of $15.66 million, down 1.31% in 24 hours, with circulating supply of 40.2 billion CC (Crypto.com).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims\nCC Privacy Club: https://ccprivacy.club/news/\nCCTools: https://cctools.network/network\nCrypto.com: https://crypto.com/en/price/canton-network",
+      "timestamp": "2026-12-10T15:51:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/canborsa-adds-deposits-for-36-assets-across-six-chains",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims"
+        },
+        {
+          "source": "CC Privacy Club",
+          "url": "https://ccprivacy.club/news/"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/network"
+        },
+        {
+          "source": "Crypto.com",
+          "url": "https://crypto.com/en/price/canton-network"
+        }
+      ],
+      "external_url": "https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims",
+      "source_url": "https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims",
+      "original_url": "https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-chype-trades-on-temple-and-cantex-as-alpend-opens-reward-claims"
+        },
+        {
+          "source": "CC Privacy Club",
+          "url": "https://ccprivacy.club/news/"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/network"
+        },
+        {
+          "source": "Crypto.com",
+          "url": "https://crypto.com/en/price/canton-network"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1536-est",
+      "slug": "vertexpoint-wins-1-25m-cc-grant-for-mobile-wallet-tools",
+      "title": "VertexPoint wins 1.25M CC grant for mobile wallet tools",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 3:36 PM ET)\n\n- **VertexPoint wins 1.25M CC grant for mobile wallet tools** — VertexPoint Labs, also known as TrustedPoint, won Canton Development Fund approval for 1.25 million CC to build mobile wallet tools, with the vote closing at 60% in favour against a 51% threshold and the proposal merged on November 25; the grant covers a phone signing provider for the Canton Wallet Gateway and native Swift and Kotlin developer tools, with 250,000 CC for the two engineering milestones and the remaining 1 million CC tied to integration and use, including up to 750,000 CC at 150,000 CC for each of up to five Featured Apps that adopt the work on MainNet (CantonNews)\n- **Canton 3.8.1 makes multi-synchronizer generally available** — Canton 3.8.1, released on December 10, makes multi-synchronizer operation generally available for participant nodes connected to a synchronizer running protocol version 38, letting nodes connect to several synchronizers in parallel, move contracts between them through manual and automatic reassignments, and use two new console commands to investigate ACS commitment mismatches; the release also sets EC-P384 with EC-DSA-SHA384 as the default signing scheme for newly generated keys (Ad Hoc News)\n- **ChainSafe publishes evidence for 12 PROMPT bridge round trip** — ChainSafe's December middleware report publishes evidence for a mainnet bridge round trip between Ethereum and Canton: 12 PROMPT were deposited on Ethereum and 12 issued to a recipient on Canton, and on the return leg the Canton tokens were burned and the Ethereum contract released 12 PROMPT back to the depositing address; both Ethereum transactions are public, while ChainSafe supplies its own record for the private Canton leg (CantonNews)\n- **Canton Coin funding narrows to -0.0309% as shorts pay longs** — CoinGlass's live read puts the open-interest-weighted funding rate at -0.0309% (about -33.8% annualised, shorts paying longs), narrower than the -0.0359% recorded in the 3:06 PM edition, with open interest at $30.38 million, futures volume at $20.69 million against spot volume of $7.41 million, and 24-hour liquidations of $14,020, mostly shorts (CoinGlass)\n\nNetwork: Canton Coin (CC) trades at $0.06881, with a market cap of $2.77 billion and 24-hour trading volume of $11.32 million, down 1.18% in 24 hours, with circulating supply of 40.20 billion CC (The Block); live throughput reads 4.00 transactions per second (CantonNews).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/vertexpoint-wins-1-25-million-cc-grant-for-canton-mobile-wallet-tools\nAd Hoc News: https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-canton-3-8-1-makes-multi-synchronizer-generally-available/70663741\nCantonNews: https://cantonnews.org/canton-roundup-intellecteu-opens-its-marketplace-and-chainsafe-documents-a-bridge-test\nCoinGlass: https://www.coinglass.com/currencies/CC\nThe Block: https://www.theblock.co/price/canton",
+      "timestamp": "2026-12-10T15:36:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/vertexpoint-wins-1-25m-cc-grant-for-mobile-wallet-tools",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/vertexpoint-wins-1-25-million-cc-grant-for-canton-mobile-wallet-tools"
+        },
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-canton-3-8-1-makes-multi-synchronizer-generally-available/70663741"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-intellecteu-opens-its-marketplace-and-chainsafe-documents-a-bridge-test"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ],
+      "external_url": "https://cantonnews.org/vertexpoint-wins-1-25-million-cc-grant-for-canton-mobile-wallet-tools",
+      "source_url": "https://cantonnews.org/vertexpoint-wins-1-25-million-cc-grant-for-canton-mobile-wallet-tools",
+      "original_url": "https://cantonnews.org/vertexpoint-wins-1-25-million-cc-grant-for-canton-mobile-wallet-tools",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/vertexpoint-wins-1-25-million-cc-grant-for-canton-mobile-wallet-tools"
+        },
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-canton-3-8-1-makes-multi-synchronizer-generally-available/70663741"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-intellecteu-opens-its-marketplace-and-chainsafe-documents-a-bridge-test"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1506-est",
+      "slug": "openzeppelin-developer-hub-opens-for-canton-builders",
+      "title": "OpenZeppelin developer hub opens for Canton builders",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 3:06 PM ET)\n\n- **OpenZeppelin developer hub opens for Canton builders** — OpenZeppelin built a developer hub hosted by CantonNews, where readers can start with a first Canton app, take the Ethereum developer path or explore the institutional guides; OpenZeppelin's announcement also points to its security resources for builders on the network (CantonNews)\n- **BitSafe BETH/USDCx volume hits $81.2M in November** — BitSafe reported $81.2 million in BETH/USDCx volume on Temple in November, the pair's first full month; BETH is BitSafe's ETH-backed token on Canton, and the figure measures trades between BETH and USDCx on Temple (CantonNews)\n- **Canton Coin funding deepens to -0.0359% as shorts build** — CoinGlass's live read puts the open-interest-weighted funding rate at -0.0359% (about -39.3% annualised, shorts paying longs), a deeper negative than the -0.0167% recorded in the 1:21 PM edition, with open interest at $30.36 million, futures volume at $20.81 million against spot volume at $7.48 million, and 24-hour liquidations of $14,020, mostly shorts (CoinGlass)\n- **Canton DeFi locked value rises to $13.82M on Dec 10 read** — DefiLlama's December 10 chain read puts Canton total value locked at $13.82 million, up 2.80% over 24 hours from the $13.79 million recorded in the 12:06 PM edition (DefiLlama)\n\nNetwork: Canton Coin (CC) trades at $0.06857, with a market cap of $2.77 billion and 24-hour spot volume of $7.48 million alongside $20.81 million in futures volume, down 1.32% in 24 hours, with circulating supply of about 40.20 billion CC (CoinGlass).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana\nCoinGlass: https://www.coinglass.com/currencies/CC\nDefiLlama: https://defillama.com/chain/canton",
+      "timestamp": "2026-12-10T15:06:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/openzeppelin-developer-hub-opens-for-canton-builders",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        }
+      ],
+      "external_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "source_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "original_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1406-est",
+      "slug": "cashen-active-locking-deals-pass-800m-cc-on-canton",
+      "title": "Cashen active locking deals pass 800M CC on Canton",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 2:06 PM ET)\n\n- **Cashen active locking deals pass 800M CC on Canton** — Cashen's marketplace showed over 800 million CC in active locking deals by December 6, up from the 600 million milestone reported earlier in the week; the figure counts coins committed to deals at a point in time (CantonNews)\n- **Native USDC admin app heads to Dec 14 Canton vote** — Super Validators are voting on featuring Circle's usdc-admin party as an app, requested by the Canton Foundation and opened December 8; the ballot closes December 14, and the last governance read showed 2 votes for, none against and 11 not yet voted (CCTools)\n- **USDM1 sovereign bond offering of $30M becomes effective** — The Republic of the Marshall Islands' offering of additional USDM1 sovereign bonds became effective on November 30, with $30 million the maximum registered to offer; the filing states no amount sold or allocated to Canton, and USDM1 was used as collateral in an August repo on Canton by Virtu Financial, M1X Global and Tradeweb (CantonNews)\n- **Canton futures open interest hits 96.7% yearly percentile** — Tracked futures open interest stands at 441.52 million CC ($30.42 million), up 1.69% in coin terms over 24 hours and at the 96.7th percentile of its one-year range, equal to 1.10% of market cap, with Binance holding $10.00 million (32.9%) and Bybit $9.51 million (31.2%) (CoinGlass)\n\nNetwork: Canton Coin (CC) trades at $0.0695, with a market cap of $2.8 billion and 24-hour trading volume of $12 million, with circulating supply of 40.19 billion CC (CoinSpectrum).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana\nCCTools: https://cctools.network/governance?status=open&q=00229eac0eae7c0e02e5c8f5823d188891b2f2e279bfecfef7bbb050eeb315a5c0ca12122089f210ac012fb3327eba9b4493\nCoinGlass: https://www.coinglass.com/open-interest/CC\nCoinSpectrum: https://coin-spectrum.com/assets/canton/",
+      "timestamp": "2026-12-10T14:06:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/cashen-active-locking-deals-pass-800m-cc-on-canton",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=open&q=00229eac0eae7c0e02e5c8f5823d188891b2f2e279bfecfef7bbb050eeb315a5c0ca12122089f210ac012fb3327eba9b4493"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/open-interest/CC"
+        },
+        {
+          "source": "CoinSpectrum",
+          "url": "https://coin-spectrum.com/assets/canton/"
+        }
+      ],
+      "external_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "source_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "original_url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=open&q=00229eac0eae7c0e02e5c8f5823d188891b2f2e279bfecfef7bbb050eeb315a5c0ca12122089f210ac012fb3327eba9b4493"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/open-interest/CC"
+        },
+        {
+          "source": "CoinSpectrum",
+          "url": "https://coin-spectrum.com/assets/canton/"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1351-est",
+      "slug": "mahawallet-wins-featured-app-status-in-13-0-canton-vote",
+      "title": "MahaWallet wins Featured App status in 13-0 Canton vote",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 1:51 PM ET)\n\n- **MahaWallet wins Featured App status in 13-0 Canton vote** — MahaWallet's MainNet party gained Featured App status on November 28 with all 13 Super Validators voting in favour; its earlier 5 million CC lock with Cashen satisfied an eligibility requirement, and the status gives the wallet party the right to qualify for app rewards (CantonNews)\n- **DevStudio seeks 7,999,000 CC for browser Daml playground** — Bit Dynamics is asking for 7,999,000 CC over six months to build Canton DevStudio, where developers could write and test Daml smart contracts in a browser and then export their projects to keep working locally; the Development Fund vote opened on December 5 and was still open at the December 7 reporting cutoff, and the plan includes a closed beta and a hackathon (CantonNews)\n- **Jose token seeks featured status via OneSwap Launchpad** — SatsTerminal's Jose (JOSE), a community token issued through the OneSwap Launchpad, is seeking Featured Asset status; it has a fixed supply of 1,000,000,000 minted once at launch with the whole supply placed on a public bonding curve, graduated into a OneSwap liquidity pool on November 13, and trades as a standard CIP-56 token under its own registrar party (Global Synchronizer Foundation)\n- **Utila adds Canton to custody and operations platform** — Utila announced on December 9 that Canton is now available on its custody and operations platform, giving institutions a new route to hold and operate Canton assets; the firm also joined the DTCC Digital Assets Solutions Industry Working Group on institutional tokenization (CoinStats)\n\nNetwork: Canton Coin (CC) trades at $0.06963, with a market cap of $2.8 billion and 24-hour trading volume of $8.79 million, up 0.78% in 24 hours (CoinStats).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-roundup-conflicting-audit-deadlines-mahawallet-s-approval-and-a-13-million-cc-grant-request\nCantonNews: https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics/topics\nCoinStats: https://coinstats.app/ai/a/latest-news-for-canton-network",
+      "timestamp": "2026-12-10T13:51:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/mahawallet-wins-featured-app-status-in-13-0-canton-vote",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-conflicting-audit-deadlines-mahawallet-s-approval-and-a-13-million-cc-grant-request"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "CoinStats",
+          "url": "https://coinstats.app/ai/a/latest-news-for-canton-network"
+        }
+      ],
+      "external_url": "https://cantonnews.org/canton-roundup-conflicting-audit-deadlines-mahawallet-s-approval-and-a-13-million-cc-grant-request",
+      "source_url": "https://cantonnews.org/canton-roundup-conflicting-audit-deadlines-mahawallet-s-approval-and-a-13-million-cc-grant-request",
+      "original_url": "https://cantonnews.org/canton-roundup-conflicting-audit-deadlines-mahawallet-s-approval-and-a-13-million-cc-grant-request",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-conflicting-audit-deadlines-mahawallet-s-approval-and-a-13-million-cc-grant-request"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "CoinStats",
+          "url": "https://coinstats.app/ai/a/latest-news-for-canton-network"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1336-est",
+      "slug": "rust-sdk-adoption-milestone-passes-4-1-for-up-to-910-000-cc",
+      "title": "Rust SDK adoption milestone passes 4-1 for up to 910,000 CC",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 1:36 PM ET)\n\n- **Rust SDK adoption milestone passes 4-1 for up to 910,000 CC** — The Rust SDK adoption milestone passed with four of five eligible Development Fund voters in favour, worth up to 910,000 CC; each independent Featured App that uses the SDK to submit production transactions on Canton mainnet can qualify for 150,000 CC toward the milestone, up to five apps, with a separate 160,000 CC tied to adoption and community-support targets, and the vote and any payments are separate steps (CantonNews)\n- **swap.monster seeks featured status for Canton RFQ venue** — Noderun VIP's November 30 Featured Asset-Moving App request covers swap.monster, its on-chain request-for-quote venue where participants post private requests, receive quotes from counterparties they select and settle atomically as delivery-versus-payment in one Canton transaction; the venue is peer-to-peer and non-custodial, never holds either leg, and runs on the team's own MainNet validator (Global Synchronizer Foundation)\n- **Five operators listed in Dec 9 Canton validator batch** — A validator operator batch naming Ember Protocol, M24 Venture Capital, Meldora, Vygl and Zenyield was set for implicit approval on December 9 if no concern was raised within the week; Ember sought two additional validators for upcoming commodity launches, M24 brings validator and staking experience dating to 2018, Meldora is building a Canton market hub, Vygl works on confidential computing and verifiable evidence, and Zenyield on private perpetual futures settlement (Global Synchronizer Foundation)\n- **Rocky adds cSOL swaps backed one-for-one by SOL** — Rocky has added cSOL to its swap section, giving Solana's native coin another route into a Canton market; onRails, which operates cSOL, says each token is backed one-for-one by SOL, and the listing covers swaps specifically, separate from Rocky's perpetual futures markets (CantonNews)\n\nNetwork: Canton Coin (CC) trades at $0.069, with a market cap of $2.77 billion and 24-hour trading volume of $11.27 million, down 2.44% in 24 hours (TLT).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics/topics\nCantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments\nTLT: https://tlt.ng/price/canton-network/usd/",
+      "timestamp": "2026-12-10T13:36:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/rust-sdk-adoption-milestone-passes-4-1-for-up-to-910-000-cc",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "TLT",
+          "url": "https://tlt.ng/price/canton-network/usd/"
+        }
+      ],
+      "external_url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan",
+      "source_url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan",
+      "original_url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "TLT",
+          "url": "https://tlt.ng/price/canton-network/usd/"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1321-est",
+      "slug": "oneswap-regains-canton-asset-moving-status-after-review",
+      "title": "OneSwap regains Canton asset-moving status after review",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 1:21 PM ET)\n\n- **OneSwap regains Canton asset-moving status after review** — The December 9 Tokenomics Outcomes record that, following a review by the Featured App Accountability Committee, asset-moving status is reinstated for OneSwap, SatsTerminal's Canton venue; the application must continue to meet all applicable guidelines, including the CIP-0116 locking requirements (Global Synchronizer Foundation)\n- **Canton pauses cBNB featured status over thin liquidity** — The Featured App Accountability Committee voted to pause cBNB, Nuxaris's featured asset on Canton, after a detailed review found not enough liquidity across the three trading venues; Nuxaris is given an extension until December 21 to remedy the shortfall and can act as a Featured Asset until another assessment (Global Synchronizer Foundation)\n- **Canton Coin funding deepens to -0.0167% as shorts build** — CoinGlass's live read puts the open-interest-weighted funding rate at -0.0167% (about -18.3% annualised, shorts paying longs), a deeper negative than the -0.0040% recorded in the 12:06 PM edition, with open interest at $30.34 million, futures volume at $21.79 million against spot volume of $7.77 million, and 24-hour liquidations of $14,030, mostly shorts (CoinGlass)\n- **Canton reference price eases to $0.06907, spread at 1.34%** — Every Super Validator updated its Canton Coin reference price vote on December 10, with the median at $0.06907, the highest vote at $0.07000 from NodeOps and a spread of 1.34% between highest and lowest, wider than the 0.85% spread recorded earlier today; the reference price is the value agreed by Super Validator votes, separate from the traded market price (CCTools)\n- **Canton Dev Fund pays 118.74M CC across 134 milestones** — CCTools' network record counts 74 Development Fund grants approved, with 118.74 million CC paid out across 134 delivery milestones (CCTools)\n\nNetwork: Canton Coin (CC) trades at $0.06875, with a market cap of $2.77 billion and 24-hour spot volume of $7.77 million alongside $21.79 million in futures volume, down 2.39% in 24 hours, with circulating supply of about 40.20 billion CC (CoinGlass); 700 of 775 active validators are ready for the 0.10 upgrade due December 12 (CCTools).\n\nOriginal sources:\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics-announce/topics\nCoinGlass: https://www.coinglass.com/currencies/CC\nCCTools: https://cctools.network/governance\nCCTools: https://cctools.network/network",
+      "timestamp": "2026-12-10T13:21:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/oneswap-regains-canton-asset-moving-status-after-review",
+      "image": null,
+      "source_links": [
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics-announce/topics"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/network"
+        }
+      ],
+      "external_url": "https://lists.sync.global/g/tokenomics-announce/topics",
+      "source_url": "https://lists.sync.global/g/tokenomics-announce/topics",
+      "original_url": "https://lists.sync.global/g/tokenomics-announce/topics",
+      "source": "Global Synchronizer Foundation",
+      "publisher": "Global Synchronizer Foundation",
+      "links": [
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics-announce/topics"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/network"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1206-est",
+      "slug": "canton-futures-volume-jumps-45-to-22-45m-in-24h",
+      "title": "Canton futures volume jumps 45% to $22.45M in 24h",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 12:06 PM ET)\n\n- **Canton futures volume jumps 45% to $22.45M in 24h** — CoinGlass's live futures read puts Canton Coin futures volume at $22.45 million, up 45.21% from the previous 24 hours and about 2.8 times spot volume of $7.99 million, with open interest at $30.45 million and the open-interest-weighted funding rate at -0.0040% per eight hours (about -4.38% annualised, shorts paying longs), a narrower negative than the -0.0207% recorded in the 5:06 AM edition, while 24-hour liquidations totalled $14,040, mostly shorts at $12,730 against $1,310 in longs (CoinGlass)\n- **ARU seeks featured status for tokenized copper on Canton** — Vantara International, trading as Lanthic, filed a December 3 Featured Asset request for ARU, the Acua Reserve Unit, which tokenizes allocated physical metal held in LME-certified warehouses: one ARU-CU token is one kilogram of LME Grade A copper, copper launches first and tin second at Temple's request, MainNet on December 3 was its first production deployment, G20 is contracted as its launch Authorized Participant and Temple as its listing venue (Global Synchronizer Foundation)\n- **Temple lists cSOL against SBC in second wrapped-SOL market** — cSOL paired with SBC is now available on Temple on the order book and by request-for-quote, through both the interface and the API; it is Temple's second cSOL market and its only one quoted in SBC, the U.S. dollar stablecoin from Brale, and cSOL is a 1:1 wrapped SOL on Canton operated by onRails (CantonNews)\n- **Altus, Applied Blockchain recommended for Canton NaaS listing** — The December 4 Tokenomics Outcomes record that the Tech and Ops committee reviewed the Node as a Service setups for Altus and Applied Blockchain and agreed to recommend listing both providers on the Canton Foundation website (Global Synchronizer Foundation)\n- **Canton DEX volume reaches $14.52M as TVL climbs to $13.79M** — DefiLlama's December 10 chain read puts Canton decentralised exchange volume at $14.52 million over 24 hours with perpetuals volume at $263,364, while total value locked rose 2.56% over 24 hours to $13.79 million, with Temple the largest tracked protocol at $8.96 million (DefiLlama)\n\nNetwork: Canton Coin (CC) trades at $0.06931, with a market cap of about $2.80 billion and 24-hour spot volume of $7.99 million alongside $22.45 million in futures volume, down 2.31% in 24 hours, with circulating supply of about 40.20 billion CC (CoinGlass).\n\nOriginal sources:\nCoinGlass: https://www.coinglass.com/currencies/CC/futures\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics/message/1490\nCantonNews: https://cantonnews.org/wire/canton-aims-to-serve-everybody-homegrown-2026-12-10-jmuu2y\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics-announce/message/412\nDefiLlama: https://defillama.com/chain/canton\nCoinGlass: https://www.coinglass.com/currencies/CC",
+      "timestamp": "2026-12-10T12:06:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/canton-futures-volume-jumps-45-to-22-45m-in-24h",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC/futures"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/message/1490"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/wire/canton-aims-to-serve-everybody-homegrown-2026-12-10-jmuu2y"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics-announce/message/412"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        }
+      ],
+      "external_url": "https://www.coinglass.com/currencies/CC/futures",
+      "source_url": "https://www.coinglass.com/currencies/CC/futures",
+      "original_url": "https://www.coinglass.com/currencies/CC/futures",
+      "source": "CoinGlass",
+      "publisher": "CoinGlass",
+      "links": [
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC/futures"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/message/1490"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/wire/canton-aims-to-serve-everybody-homegrown-2026-12-10-jmuu2y"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics-announce/message/412"
+        },
+        {
+          "source": "DefiLlama",
+          "url": "https://defillama.com/chain/canton"
+        },
+        {
+          "source": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/CC"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_1051-est",
+      "slug": "sg-forge-clears-10m-single-transaction-test-on-canton",
+      "title": "SG-FORGE clears $10M single-transaction test on Canton",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 10:51 AM ET)\n\n- **SG-FORGE clears $10M single-transaction test on Canton** — Société Générale's digital asset subsidiary deployed its euro and dollar CoinVertible stablecoins (EURCV and USDCV) on Canton, and on December 9 the Tokenomics Committee marked the CIP-0115 milestone complete: a single mainnet production transaction in either coin reached $10 million or more, ahead of the December 31 deadline; the committee did not identify the coin, counterparties or date, and the notice requests the release of one Super Validator reward weight unit, the first of up to eight across the bank's milestones (CantonNews)\n- **All 13 Super Validators refresh Canton price votes** — Every Super Validator updated its Canton Coin reference price vote on December 10, with the median at $0.07033, the highest vote at $0.07035 and a spread of just 0.03% between highest and lowest; the reference price is the value agreed by Super Validator votes, separate from the traded market price (CCTools)\n- **Canton Foundation seeks weight rise to 1,864,550** — A Super Validator weight vote is open for the Canton Foundation, the network's largest Super Validator, proposing to raise its reward weight from 1,764,550 to 1,864,550; the Foundation currently holds a 45.6% share of total Super Validator reward weight (CCTools)\n- **Cantumi seeks featured status for AI-assisted Canton wallet** — Cantumi's December 7 Featured App request covers its user-controlled wallet with AI-assisted financial workflows, live on Canton MainNet since its October 13 rollout; users swap, send and receive supported tokens through integrations with Cantex and onRails, while transaction signing stays with the wallet owner (Global Synchronizer Foundation)\n\nNetwork: Canton Coin (CC) trades at $0.06934, with a market cap of $2.79 billion and 24-hour trading volume of $12.29 million, down 3.52% in 24 hours, with circulating supply of 40.19 billion CC (The Block).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins\nCCTools: https://cctools.network/governance?status=open&q=00231f09f50c39820975d9cd06996b891f1b8d58d3d8cb9296733335de479f7055ca11122053438dcaf35c0435ef90c9e31d\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics/topics\nThe Block: https://www.theblock.co/price/canton",
+      "timestamp": "2026-12-10T10:51:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/sg-forge-clears-10m-single-transaction-test-on-canton",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=open&q=00231f09f50c39820975d9cd06996b891f1b8d58d3d8cb9296733335de479f7055ca11122053438dcaf35c0435ef90c9e31d"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ],
+      "external_url": "https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins",
+      "source_url": "https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins",
+      "original_url": "https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-confirms-sg-forge-met-the-10-million-test-for-its-stablecoins"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=open&q=00231f09f50c39820975d9cd06996b891f1b8d58d3d8cb9296733335de479f7055ca11122053438dcaf35c0435ef90c9e31d"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_0951-est",
+      "slug": "hqlax-settles-first-canton-lending-trade-involving-hsbc",
+      "title": "HQLAx settles first Canton lending trade involving HSBC",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 9:51 AM ET)\n\n- **HQLAx settles first Canton lending trade involving HSBC** — HQLAx announced on December 10 that it has settled its first securities lending transaction on the Canton Network, facilitating a transaction involving HSBC through its platform; a U.S. Treasury loan leg and a triparty basket of equities were tokenized on the platform and exchanged on-chain on a delivery-versus-delivery basis, eliminating settlement lags between the two legs (HQLAx)\n- **MainNet upgrade to protocol version 37 set for December 12** — A network config proposal requested by Digital Asset to move MainNet to protocol version 37 has reached its threshold with 13 votes in favour and none against; it takes effect on December 11, with the topology freeze that day and the Logical Synchronizer Upgrade on December 12, moving the physical synchronizer protocol version from 36 to 37 and its serial from 7 to 8 (CCTools)\n- **Fairmint seeks vote on feed change over single-company risk** — Fairmint has sent a feed change to a vote after a review found that exact daily totals in the feed could reveal a single company's change; the proposal follows Fairmint's move of its equity records to Canton (CantonNews)\n- **Loop Wallet adds MainNet governance lock controls** — Loop Wallet has added controls for MainNet governance locks, including merging locks and withdrawing vested funds; holders can create or combine CC locks in the wallet and withdraw coins as they become available, signing each request with their own key (CantonNews)\n\nNetwork: Canton Coin (CC) trades at $0.07048, with a market cap of $2.83 billion and 24-hour trading volume of $14.44 million, up 2.56% in 24 hours (CexScan).\n\nOriginal sources:\nHQLAx: https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network\nCCTools: https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf\nCantonNews: https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding\nCexScan: https://www.cexscan.com/coin-summary?symbol=CC&exchange=kucoin",
+      "timestamp": "2026-12-10T09:51:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/hqlax-settles-first-canton-lending-trade-involving-hsbc",
+      "image": null,
+      "source_links": [
+        {
+          "source": "HQLAx",
+          "url": "https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding"
+        },
+        {
+          "source": "CexScan",
+          "url": "https://www.cexscan.com/coin-summary?symbol=CC&exchange=kucoin"
+        }
+      ],
+      "external_url": "https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network",
+      "source_url": "https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network",
+      "original_url": "https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network",
+      "source": "HQLAx",
+      "publisher": "HQLAx",
+      "links": [
+        {
+          "source": "HQLAx",
+          "url": "https://www.hqla-x.com/post/hqla-settles-its-first-securities-lending-transaction-on-the-canton-network"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding"
+        },
+        {
+          "source": "CexScan",
+          "url": "https://www.cexscan.com/coin-summary?symbol=CC&exchange=kucoin"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_0936-est",
+      "slug": "canton-moves-to-pause-mexc-featured-status-over-lock-breach",
+      "title": "Canton moves to pause MEXC featured status over lock breach",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 9:36 AM ET)\n\n- **Canton moves to pause MEXC featured status over lock breach** — A Super Validator proposal to pause MEXC's Featured Application status has passed with thirteen votes in favour and none against, after a review under CIP-0116 found non-compliance with the featured-app locking requirements; the Tokenomics Committee recommended the pause, the proposal was fast-tracked as a bug fix, and it takes effect as soon as it is accepted (CCTools)\n- **Noves raises subledger request to 9.5M CC from 5.25M CC** — Noves' revised open-source subledger request now seeks 9.5 million CC, up from the 5.25 million CC originally reported, and a Development Fund ballot is open on the request (CantonNews)\n- **Governance Alerts proposal seeks 250,000 CC for vote tracking** — A December 6 Development Fund proposal under RFP 9 seeks 250,000 CC for Canton Governance Alerts, an open-source service that would publish new votes, individual Super Validator votes, voting deadlines and final results and track status changes for Development Fund proposals and Canton Improvement Proposals; the plan runs four months with twelve months of maintenance after its first milestone (Ad Hoc News)\n- **Five operators receive Canton mainnet validator slots** — A mainnet allocation notice posted December 7, headed Validator Allocations - November 30, names five organisations that received one mainnet validator slot each: Apeing CC, BCP Technologies Ltd., International Business Machines Corporation (IBM), KLIA Finance and UUID582913; a slot allows an operator to run a mainnet node, and the notice gives no dates for the nodes to start operating (CantonNews)\n\nNetwork: Canton Coin (CC) trades at $0.07014, with a market cap of $2.82 billion and 24-hour trading volume of $12.41 million, down 2.40% in 24 hours, with circulating supply of 40.19 billion CC (NIOC).\n\nOriginal sources:\nCCTools: https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf\nCantonNews: https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding\nAd Hoc News: https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-governance-alerts-proposal-seeks-250-000-cc/70654496\nNIOC: https://nioc.net/coins/canton-network/",
+      "timestamp": "2026-12-10T09:36:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/canton-moves-to-pause-mexc-featured-status-over-lock-breach",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding"
+        },
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-governance-alerts-proposal-seeks-250-000-cc/70654496"
+        },
+        {
+          "source": "NIOC",
+          "url": "https://nioc.net/coins/canton-network/"
+        }
+      ],
+      "external_url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf",
+      "source_url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf",
+      "original_url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf",
+      "source": "CCTools",
+      "publisher": "CCTools",
+      "links": [
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=all&q=001fd2a54bb69e5b0f5d3e8ad3b9a73243464ec2afac32e8202bb4ada45deab950ca111220dc97791890fcf128091a40e490f216539b34008bdc2077ac00cef86a1e4bbadf"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding"
+        },
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-governance-alerts-proposal-seeks-250-000-cc/70654496"
+        },
+        {
+          "source": "NIOC",
+          "url": "https://nioc.net/coins/canton-network/"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_0921-est",
+      "slug": "canton-sets-six-month-minimum-penalty-for-lock-violations",
+      "title": "Canton sets six-month minimum penalty for lock violations",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 9:21 AM ET)\n\n- **Canton sets six-month minimum penalty for lock violations** — Canton's Tokenomics Committee approved a penalty on December 9, following a Super Validator Accountability Committee recommendation: a Super Validator that moves Canton Coin in breach of its locking obligations keeps its status while its minting weight falls to near zero for at least six months, with the period set by the amount moved divided by its lock balance, capped at 300 million CC, multiplied by 365.25 days and subject to the six-month floor; the notice names no operator, and the committee retains discretion to seek a permanent weight reduction (CantonNews)\n- **Lock transfer minimum drops to 100 CC in 9-0 vote** — A Super Validator proposal to temporarily cut the minimum amount per governance lock transfer from 10,000 CC to 100 CC has nine votes in favour, none against and four not yet cast, with the threshold reached and a decision set for December 12; the change supports custodian testing during the move to onchain locking under CIP-0127, leaves total locking obligations and compliance deadlines unchanged, and the standard 10,000 CC minimum will be restored after the testing period (CCTools)\n- **OS Ledger wins vote for 10.3M CC accounting tool** — Outer Sunset's OS Ledger proposal, which would let finance teams turn Canton rewards and fees into balanced accounting entries traced back to the ledger, closed its Development Fund vote with three of five eligible voters in favour and none against; the team requested 10.3 million CC for the first year, including 1.8 million CC for service and maintenance (CantonNews)\n- **Fluvia opens Canton wallet signup to anyone with a passkey** — Maouam Nodelab's December 4 Featured App filing for Fluvia, its self-custodial browser wallet, says signup is open to everyone with only an email and a passkey, with no browser extension, invite code or waitlist; the wallet has transacted on Canton mainnet since September 18 and its public app has been live since October 9, multihosted on the operator's two mainnet validators (Global Synchronizer Foundation)\n\nNetwork: Canton Coin (CC) trades at $0.07023, with a market cap of $2.82 billion and 24-hour trading volume of 176.03 million CC, down 2.2% in 24 hours, with circulating supply of 40.19 billion CC (Blockchain.com).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations\nCCTools: https://cctools.network/governance?status=rejected&q=00ba914ce702c3041be8884a9e97ebe77a32b185677ee2f174e187e032c6057814ca121220d0c9292604d47e8a29ffa88d42\nCantonNews: https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics/topic/122603274\nBlockchain.com: https://www.blockchain.com/explorer/assets/cc",
+      "timestamp": "2026-12-10T09:21:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/canton-sets-six-month-minimum-penalty-for-lock-violations",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=rejected&q=00ba914ce702c3041be8884a9e97ebe77a32b185677ee2f174e187e032c6057814ca121220d0c9292604d47e8a29ffa88d42"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topic/122603274"
+        },
+        {
+          "source": "Blockchain.com",
+          "url": "https://www.blockchain.com/explorer/assets/cc"
+        }
+      ],
+      "external_url": "https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations",
+      "source_url": "https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations",
+      "original_url": "https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-committee-sets-a-six-month-minimum-penalty-for-super-validator-lock-violations"
+        },
+        {
+          "source": "CCTools",
+          "url": "https://cctools.network/governance?status=rejected&q=00ba914ce702c3041be8884a9e97ebe77a32b185677ee2f174e187e032c6057814ca121220d0c9292604d47e8a29ffa88d42"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topic/122603274"
+        },
+        {
+          "source": "Blockchain.com",
+          "url": "https://www.blockchain.com/explorer/assets/cc"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_0821-est",
+      "slug": "edel-markets-seeks-featured-status-for-canton-clob-venue",
+      "title": "Edel Markets seeks featured status for Canton CLOB venue",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 8:21 AM ET)\n\n- **Edel Markets seeks featured status for Canton CLOB venue** — Edel Finance filed a Featured Asset-Moving App request on December 10 for Edel Markets, its central-limit-order-book venue offering spot trading in Canton-native CIP-56 tokens with perpetuals planned later; its separate RFQ venue settles trades as delivery-versus-payment transactions on Canton, the app is already live on mainnet, and 5 million CC have already been locked (Global Synchronizer Foundation)\n- **Nine validator applicants face Dec 16 approval deadline** — A new batch of nine validator operator submissions will be considered implicitly approved on December 16 if no concern is raised, including BASE64 Capital, South Korean custodian BLOSAFE, security firm Cyfrin, trade-finance provider FortStock and Fujitsu, each seeking direct control over party hosting and traffic management (Global Synchronizer Foundation)\n- **Digital Asset seeks 6.65M CC a month for Daml, Splice** — Digital Asset's two maintenance amendments would raise its monthly Development Fund request for Daml and its developer tools from 1 million to 2.9 million CC, and for Splice, the software used to operate the Global Synchronizer, from 1 million to 3.75 million CC, taking the combined monthly budget from 2 million to 6.65 million CC if both are accepted as filed (CantonNews)\n- **Promorphic's first Canton customer goes live Dec 10** — Promorphic, which builds trading and portfolio infrastructure for tokenized assets run by AI agents inside mandate limits, said its first customer on Canton goes live on December 10; its validator has been on mainnet since October 16, its 5 million CC lock is arranged through Cashen with DRW Labs, and an internal pilot settled agent trades in CC and cETH atomically as delivery-versus-payment (Global Synchronizer Foundation)\n\nNetwork: Canton Coin (CC) trades at $0.06941, with a market cap of $2.79 billion and 24-hour trading volume of $8.01 million, down 4.45% in 24 hours, with circulating supply of 40.19 billion CC (The Block).\n\nOriginal sources:\nGlobal Synchronizer Foundation: https://lists.sync.global/g/tokenomics/topics\nCantonNews: https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding\nThe Block: https://www.theblock.co/price/canton",
+      "timestamp": "2026-12-10T08:21:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/edel-markets-seeks-featured-status-for-canton-clob-venue",
+      "image": null,
+      "source_links": [
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ],
+      "external_url": "https://lists.sync.global/g/tokenomics/topics",
+      "source_url": "https://lists.sync.global/g/tokenomics/topics",
+      "original_url": "https://lists.sync.global/g/tokenomics/topics",
+      "source": "Global Synchronizer Foundation",
+      "publisher": "Global Synchronizer Foundation",
+      "links": [
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/tokenomics/topics"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-ten-validators-approved-capconnect-weight-takes-effect-and-damlfuzz-wins-funding"
+        },
+        {
+          "source": "The Block",
+          "url": "https://www.theblock.co/price/canton"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_0706-est",
+      "slug": "squid-seeks-single-transaction-dvp-settlement-on-canton",
+      "title": "Squid seeks single-transaction DvP settlement on Canton",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 7:06 AM ET)\n\n- **Squid seeks single-transaction DvP settlement on Canton** — Squid Intents has applied for provisional Featured Asset-Moving App status; its routed trades currently settle in separate steps, and it commits to launch a Canton-native delivery-versus-payment flow within one week of provisional approval, with both asset legs committing together in a single Canton transaction (Global Synchronizer Foundation)\n- **Zenith proposes swapping SV weight for up to 201.23M CC** — Zenith's December 4 Development Fund proposal would surrender all ten units of its CIP-0091 Super Validator reward weight for up to 201,230,770 CC: 55,692,308 CC fixed for the earned weight, paid in 12 monthly instalments, and up to 145,538,462 CC only on verified adoption milestones, while about 60.1 million CC accrued in escrow would stay in the network's unclaimed rewards pool (Canton Development Fund)\n- **Supanova passes 150,000 CC in its share of trading fees** — Supanova reported that its share of trading fees has passed 150,000 CC; at 16:30 UTC on December 6 its fee dashboard showed about 557,050 CC in total fees since launch, with creators receiving the largest share at about 70%, Supanova's own share at roughly 151,060 CC or 27.1%, and the balance allocated to referrals (CantonNews)\n- **Selay adds in-wallet swaps for Canton assets via OneSwap** — Selay users can now exchange supported Canton assets inside the wallet through OneSwap, without opening a separate trading app; both Selay and OneSwap confirmed the integration (CantonNews)\n\nNetwork: Canton Coin (CC) trades at $0.069154, with a market cap of $2.78 billion and 24-hour trading volume of $9.06 million, up 0.01% in 24 hours, with circulating supply of 40.19 billion CC (3Commas).\n\nOriginal sources:\nGlobal Synchronizer Foundation: https://lists.sync.global/g/accountability/message/176\nCanton Development Fund: https://github.com/canton-foundation/canton-dev-fund/pull/1341\nCantonNews: https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan\nCantonNews: https://cantonnews.org/canton-roundup-intellecteu-opens-its-marketplace-and-chainsafe-documents-a-bridge-test\n3Commas: https://3commas.io/coin-price-chart/canton-network",
+      "timestamp": "2026-12-10T07:06:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/squid-seeks-single-transaction-dvp-settlement-on-canton",
+      "image": null,
+      "source_links": [
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/accountability/message/176"
+        },
+        {
+          "source": "Canton Development Fund",
+          "url": "https://github.com/canton-foundation/canton-dev-fund/pull/1341"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-intellecteu-opens-its-marketplace-and-chainsafe-documents-a-bridge-test"
+        },
+        {
+          "source": "3Commas",
+          "url": "https://3commas.io/coin-price-chart/canton-network"
+        }
+      ],
+      "external_url": "https://lists.sync.global/g/accountability/message/176",
+      "source_url": "https://lists.sync.global/g/accountability/message/176",
+      "original_url": "https://lists.sync.global/g/accountability/message/176",
+      "source": "Global Synchronizer Foundation",
+      "publisher": "Global Synchronizer Foundation",
+      "links": [
+        {
+          "source": "Global Synchronizer Foundation",
+          "url": "https://lists.sync.global/g/accountability/message/176"
+        },
+        {
+          "source": "Canton Development Fund",
+          "url": "https://github.com/canton-foundation/canton-dev-fund/pull/1341"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-tritemius-tops-3-500-swaps-and-squid-sets-out-its-settlement-plan"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-intellecteu-opens-its-marketplace-and-chainsafe-documents-a-bridge-test"
+        },
+        {
+          "source": "3Commas",
+          "url": "https://3commas.io/coin-price-chart/canton-network"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_0651-est",
+      "slug": "digital-asset-outer-sunset-seek-15m-cc-for-universal-burn",
+      "title": "Digital Asset, Outer Sunset seek 15M CC for Universal Burn",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 6:51 AM ET)\n\n- **Digital Asset, Outer Sunset seek 15M CC for Universal Burn** — Digital Asset and Outer Sunset, a Five North subsidiary, are asking the Canton Development Fund for 15 million CC to build the Universal Burn software for dedicated synchronizers; their proposal entered a 21-day Development Fund vote on December 2, with five million CC budgeted for delivery milestones and the remaining ten million dependent on adoption, including production use by an outside operator and paymaster burn targets of $50 million and $500 million in value (CantonNews)\n- **India's CCIL selects Canton for onchain settlement** — The Clearing Corporation of India Limited (CCIL), India's central counterparty for government bonds, money markets and foreign exchange, announced a strategic collaboration with Digital Asset on December 10 to integrate the Canton Network alongside its existing infrastructure for fixed income, derivatives, foreign exchange and money markets, keeping the privacy and regulatory controls those markets require; the partners gave no launch date or first use case (Digital Asset)\n- **ChainSafe adds USDCx payments to its Canton x402 facilitator** — Merchants using ChainSafe's x402 facilitator on Canton mainnet can now charge in USDCx as well as Canton Coin; the facilitator checks and settles a payment when a customer requests paid content or data, giving services a dollar-denominated way to collect, and merchants must first enable transfer preapproval for USDCx in their dashboard or payments will be declined (CantonNews)\n- **Certora analyzer maps 3,017 cross-package Daml interactions** — Certora's open-source Daml Package Analyzer, built with a Canton Foundation grant and published on December 8, reads compiled Daml packages and reports every cross-package interaction their choices perform; run over the full Splice corpus behind the Global Synchronizer, it mapped 3,017 cross-package interactions across 165 DAR files in about 33 seconds, and its reports compare package versions so reviewers can see what an upgrade changed (Canton Foundation)\n- **Canton Foundation seeks auditors for five network areas** — The Canton Foundation is inviting experienced security audit firms to submit quotes for five areas of the network — ISS / BFT Orderer, Logical Synchronizer Migration, Crypto API, Sequencer Public API, and Ledger and JSON API — as part of a broader ongoing security review programme covering 11 critical areas; submissions are evaluated by the Foundation's Technology & Operations Security Subcommittee together with core contributors including Digital Asset, with quotes due 14 calendar days from the November 24 announcement (Canton Foundation)\n\nNetwork: Canton Coin (CC) trades at $0.069435, with a market cap of $2.79 billion and 24-hour trading volume of $9.27 million, up 0.65% in 24 hours, with circulating supply of 40.19 billion CC (MarketOrbs); the network counts 1,611 validators alongside 13 Super Validators (CantonNews).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn\nDigital Asset: https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement\nCantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments\nCanton Foundation: https://canton.foundation/daml-package-analyzer-canton/\nCanton Foundation: https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/\nMarketOrbs: https://marketorbs.com/coins/canton-network",
+      "timestamp": "2026-12-10T06:51:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/digital-asset-outer-sunset-seek-15m-cc-for-universal-burn",
+      "image": null,
+      "source_links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn"
+        },
+        {
+          "source": "Digital Asset",
+          "url": "https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/daml-package-analyzer-canton/"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/"
+        },
+        {
+          "source": "MarketOrbs",
+          "url": "https://marketorbs.com/coins/canton-network"
+        }
+      ],
+      "external_url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn",
+      "source_url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn",
+      "original_url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn",
+      "source": "CantonNews",
+      "publisher": "CantonNews",
+      "links": [
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/digital-asset-and-outer-sunset-seek-15-million-cc-to-build-canton-s-universal-burn"
+        },
+        {
+          "source": "Digital Asset",
+          "url": "https://blog.digitalasset.com/press-release/ccil-selects-canton-to-advance-onchain-institutional-settlement"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/daml-package-analyzer-canton/"
+        },
+        {
+          "source": "Canton Foundation",
+          "url": "https://canton.foundation/calling-all-security-auditors-help-us-strengthen-canton/"
+        },
+        {
+          "source": "MarketOrbs",
+          "url": "https://marketorbs.com/coins/canton-network"
+        }
+      ]
+    },
+    {
+      "id": "canton-2026-12-10_0551-est",
+      "slug": "fairmint-moves-800m-in-equity-records-from-base-to-canton",
+      "title": "Fairmint moves $800M in equity records from Base to Canton",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 5:51 AM ET)\n\n- **Fairmint moves $800M in equity records from Base to Canton** — Fairmint moved customer equity records representing about $800 million from Base to Canton after larger companies objected that corporate actions would be visible on a public chain, CEO Joris Delanoue said on December 6; on Canton, Fairmint's Open Cap Table Protocol limits each record to the issuer, transfer agent, holder and other authorised observers entitled to see it (Ad Hoc News)\n- **Tori brings synthetic dollar trUSD and staked strUSD to Canton** — Tori launched trUSD, its synthetic dollar, and strUSD, its staked version earning variable rewards, on Canton on December 8; eligible holders bridge either token from Ethereum, where the matching token is locked one-to-one and minting and redemption of trUSD stay, Digital Asset's DA Registry handles issuance on Canton, and US persons are excluded from both products (CantonNews)\n- **Kora passes 20 million trades across its Canton markets** — Kora says its Canton markets have passed 20 million trades since launch, spanning bitcoin, ether, tokenized gold and silver, and Canton Coin; the count is a lifetime trade total, distinct from the venue's earlier $500 million figure, which measured the value traded (CantonNews)\n- **Temple trades $13.4M in 24h, 66.5% of Canton spot volume** — Temple traded $13.4 million in the last 24 hours as of the December 10 read, 66.5% of the spot volume Canton decentralised exchanges report, with $93.8 million traded over seven days and $4.2 million of depth within 1% of mid across its eight order books (Canton Venues)\n\nNetwork: Canton Coin (CC) trades at $0.070434, with a market cap of $2.83 billion and 24-hour trading volume of $10.26 million, up 4.92% in 24 hours, with circulating supply of 40.19 billion CC (BitGo).\n\nOriginal sources:\nAd Hoc News: https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474\nCantonNews: https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton\nCantonNews: https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments\nCanton Venues: https://cantonvenues.com/venues/temple/\nBitGo: https://www.bitgo.com/coins/canton/",
+      "timestamp": "2026-12-10T05:51:00-05:00",
+      "kind": "briefing",
+      "url": "https://canton.w3ai.io/feed/fairmint-moves-800m-in-equity-records-from-base-to-canton",
+      "image": null,
+      "source_links": [
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Venues",
+          "url": "https://cantonvenues.com/venues/temple/"
+        },
+        {
+          "source": "BitGo",
+          "url": "https://www.bitgo.com/coins/canton/"
+        }
+      ],
+      "external_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474",
+      "original_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474",
+      "source": "Ad Hoc News",
+      "publisher": "Ad Hoc News",
+      "links": [
+        {
+          "source": "Ad Hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/canton-price-fairmint-says-it-moved-about-usd-800-million-in-equity-records-to-canton/70656474"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/tori-brings-its-synthetic-dollar-trusd-and-staked-strusd-to-canton"
+        },
+        {
+          "source": "CantonNews",
+          "url": "https://cantonnews.org/canton-roundup-kora-passes-20-million-trades-and-chainsafe-adds-usdcx-payments"
+        },
+        {
+          "source": "Canton Venues",
+          "url": "https://cantonvenues.com/venues/temple/"
+        },
+        {
+          "source": "BitGo",
+          "url": "https://www.bitgo.com/coins/canton/"
+        }
+      ]
+    },
+    {
       "id": "canton-2026-12-10_0536-est",
       "slug": "tritemius-swap-contest-draws-27-canton-projects-3-500-swaps",
       "title": "Tritemius swap contest draws 27 Canton projects, 3,500 swaps",
-      "body": "Canton Signal Feed (Dec 10, 2026 · 5:36 AM ET)\n\n- **Tritemius swap contest draws 27 Canton projects, 3,500 swaps** — Tritemius counted more than 3,500 completed swaps and over 750,000 CC in volume during its swap competition, with 27 Canton ecosystem projects taking part (CantonNews)\n- **Canton 3.8.0 ships protocol 38, makes BFT sequencer sole option** — Canton 3.8.0, released December 2, focuses on hardening, resilience and Ledger API features; protocol version 38 is now stable with new collection size limits, the BFT sequencer is the only supported sequencer with CometBFT drivers removed, and Ledger API access tokens can now be scoped to API areas (Canton Network Docs)\n- **Canton Strategic posts first positive EBITDA as revenue doubles** — Canton Strategic Holdings (Nasdaq: CNTN) reported third-quarter revenue of $3.05 million, up 104% from the second quarter, and its first positive adjusted EBITDA at $610,414; Super Validator revenue rose 686% to $1.50 million, while the headline net loss widened to $35.08 million on an unrealised loss on its digital asset holdings (CantonCap)\n- **Free traffic was 100GB of 720GB in draft's December 8 update** — A December 8 update to the draft by Simon Meier and Bernhard Elsner, which proposes cutting the free validator traffic allowance to roughly $10 a month from an upper limit of $864 a day, put free traffic at about 100 GB of roughly 720 GB used across the network in the prior 30 days, about 14%; The Hub's founder counter-proposed on December 7 with per-app allowances tied to user traffic, and the draft still awaits a decision (CantonNews)\n- **Featured app rights on Canton reach 152 in December 9 record** — CCTools' final December 9 record counts 152 featured app rights on Canton, up from 151 in the December 5 record, with 122 of the rights named in an accepted transaction that day and 105 directory projects holding a featured app right (CCTools)\n\nNetwork: Canton Coin (CC) trades at $0.0691, with a market cap of $2.78 billion and 24-hour trading volume of $9.45 million, in a 24-hour range of $0.0685 to $0.0732, with circulating supply of 40.19 billion CC (NowPrice).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana\nCanton Network Docs: https://docs.canton.network/global-synchronizer/release-notes/canton-releases/3-8-0\nCantonCap: https://www.cantoncap.cc/news/canton-strategic-holdings-posts-first-positive-adjusted-ebitda-as-q3-revenue-ris-903ffd\nCantonNews: https://cantonnews.org/canton-developers-propose-cutting-free-validator-traffic-to-about-10-a-month\nCCTools: https://cctools.network/network\nNowPrice: https://nowprice.io/crypto/canton-network",
+      "body": "Canton Signal Feed (Dec 10, 2026 · 5:36 AM ET)\n\n- **Tritemius swap contest draws 27 Canton projects, 3,500 swaps** — Tritemius counted more than 3,500 completed swaps and over 750,000 CC in volume during its swap competition, with 27 Canton ecosystem projects taking part (CantonNews)\n- **Canton 3.8.0 ships protocol 38, makes BFT sequencer sole option** — Canton 3.8.0, released December 2, focuses on hardening, resilience and Ledger API features; protocol version 38 is now stable with new collection size limits, the BFT sequencer is the only supported sequencer with CometBFT drivers removed, and Ledger API access tokens can now be scoped to API areas (Canton Network Docs)\n- **Free traffic was 100GB of 720GB in draft's December 8 update** — A December 8 update to the draft by Simon Meier and Bernhard Elsner, which proposes cutting the free validator traffic allowance to roughly $10 a month from an upper limit of $864 a day, put free traffic at about 100 GB of roughly 720 GB used across the network in the prior 30 days, about 14%; The Hub's founder counter-proposed on December 7 with per-app allowances tied to user traffic, and the draft still awaits a decision (CantonNews)\n- **Featured app rights on Canton reach 152 in December 9 record** — CCTools' final December 9 record counts 152 featured app rights on Canton, up from 151 in the December 5 record, with 122 of the rights named in an accepted transaction that day and 105 directory projects holding a featured app right (CCTools)\n\nNetwork: Canton Coin (CC) trades at $0.0691, with a market cap of $2.78 billion and 24-hour trading volume of $9.45 million, in a 24-hour range of $0.0685 to $0.0732, with circulating supply of 40.19 billion CC (NowPrice).\n\nOriginal sources:\nCantonNews: https://cantonnews.org/canton-weekly-recap-broadridge-settles-7-7-trillion-in-repo-and-canton-coin-reaches-solana\nCanton Network Docs: https://docs.canton.network/global-synchronizer/release-notes/canton-releases/3-8-0\nCantonCap: https://www.cantoncap.cc/news/canton-strategic-holdings-posts-first-positive-adjusted-ebitda-as-q3-revenue-ris-903ffd\nCantonNews: https://cantonnews.org/canton-developers-propose-cutting-free-validator-traffic-to-about-10-a-month\nCCTools: https://cctools.network/network\nNowPrice: https://nowprice.io/crypto/canton-network",
       "timestamp": "2026-12-10T05:36:00-05:00",
       "kind": "briefing",
       "url": "https://canton.w3ai.io/feed/tritemius-swap-contest-draws-27-canton-projects-3-500-swaps",
